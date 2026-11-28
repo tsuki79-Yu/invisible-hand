@@ -2,26 +2,9 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-28T15:54:13.593Z",
+  "updated": "2026-11-28T18:58:14.952Z",
   "week": "28 November 2026",
   "picks": [
-    {
-      "loud": {
-        "t": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-        "n": 5,
-        "term": "Spains"
-      },
-      "quiet": {
-        "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
-      },
-      "why": "Spains is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Spains story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
-    },
     {
       "loud": {
         "t": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
@@ -31,13 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "France's inflation slows to 2.9% in November as energy prices fall",
+        "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
         "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/11/27/frances-inflation-slows-to-29-in-november-as-energy-prices-fall"
+        "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
       },
-      "why": "Trump is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Trump story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Trump is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Trump story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
+    },
+    {
+      "loud": {
+        "t": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Tariffs"
+      },
+      "quiet": {
+        "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+      },
+      "why": "Tariffs is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Tariffs story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
