@@ -2,41 +2,41 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-28T18:58:14.952Z",
+  "updated": "2026-11-28T21:52:33.349Z",
   "week": "28 November 2026",
   "picks": [
     {
       "loud": {
-        "t": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
+        "t": "Record spending expected on Black Friday",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday",
         "n": 4,
-        "term": "Trump"
+        "term": "Black"
       },
       "quiet": {
         "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
       },
-      "why": "Trump is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Trump story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "why": "Black is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Black story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     },
     {
       "loud": {
-        "t": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Tariffs"
+        "t": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
+        "n": 3,
+        "term": "Trump"
       },
       "quiet": {
         "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
       },
-      "why": "Tariffs is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Tariffs story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Trump is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trump story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
