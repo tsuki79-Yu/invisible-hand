@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-29T04:02:22.659Z",
+  "updated": "2026-11-29T07:19:47.989Z",
   "week": "29 November 2026",
   "picks": [
     {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+        "t": "Swiss vote on easing arms export rules amid debate over neutrality",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Trump story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "Trump is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Trump story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     },
     {
       "loud": {
-        "t": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+        "t": "Record spending expected on Black Friday",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday",
         "n": 3,
-        "term": "Spains"
+        "term": "Black"
       },
       "quiet": {
-        "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "t": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss"
       },
-      "why": "Spains is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Spains story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Black is all over the news today (3 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Black story (3 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
