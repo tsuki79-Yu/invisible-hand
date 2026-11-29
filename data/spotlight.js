@@ -2,41 +2,41 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-28T21:52:33.349Z",
-  "week": "28 November 2026",
+  "updated": "2026-11-29T01:18:04.113Z",
+  "week": "29 November 2026",
   "picks": [
     {
       "loud": {
-        "t": "Record spending expected on Black Friday",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/2026/11/27/nx-s1-6047460/record-spending-expected-on-black-friday",
+        "t": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
         "n": 4,
-        "term": "Black"
+        "term": "Trump"
       },
       "quiet": {
         "t": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
       },
-      "why": "Black is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Black story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "why": "Trump is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Trump story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     },
     {
       "loud": {
-        "t": "Trump tariffs brought EU and Indonesia closer on trade, minister tells Euronews",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/11/27/trump-tariffs-brought-eu-and-indonesia-closer-on-trade-minister-tells-euronews",
+        "t": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
         "n": 3,
-        "term": "Trump"
+        "term": "Spains"
       },
       "quiet": {
         "t": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Trump story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Spains is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Spains story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
