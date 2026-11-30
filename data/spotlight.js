@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-30T19:15:16.818Z",
+  "updated": "2026-11-30T22:05:53.284Z",
   "week": "30 November 2026",
   "picks": [
     {
@@ -27,16 +27,16 @@ window.IH_SPOTLIGHT = {
         "t": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
-        "n": 3,
-        "term": "Delays"
+        "n": 4,
+        "term": "Next"
       },
       "quiet": {
         "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Delays is all over the news today (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Delays story (3 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Next is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Next story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
