@@ -2,14 +2,14 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-30T13:28:15.683Z",
+  "updated": "2026-11-30T16:14:10.757Z",
   "week": "30 November 2026",
   "picks": [
     {
       "loud": {
-        "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "t": "Some Scots in higher council tax bands to get £100 energy payment",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
         "n": 3,
         "term": "Energy"
       },
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+        "t": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– business live",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
         "n": 3,
-        "term": "Bank"
+        "term": "Next"
       },
       "quiet": {
         "t": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze"
       },
-      "why": "Bank is all over the news today (3 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Bank story (3 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "why": "Next is all over the news today (3 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Next story (3 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
       "topic": "gdp"
     },
     {
