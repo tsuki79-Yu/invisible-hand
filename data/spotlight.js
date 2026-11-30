@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-11-30T04:24:28.956Z",
+  "updated": "2026-11-30T07:43:23.432Z",
   "week": "30 November 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Project"
       },
       "quiet": {
-        "t": "An important step toward developing Bukhara’s agricultural and industrial potential",
+        "t": "Uzbekhydroenergo JSC and Eurasian Development Bank expand cooperation",
         "src": "UzA",
-        "u": "https://uza.uz/en/posts/an-important-step-toward-developing-bukharas-agricultural-and-industrial-potential_946345"
+        "u": "https://uza.uz/en/posts/uzbekhydroenergo-jsc-and-eurasian-development-bank-expand-cooperation_946066"
       },
-      "why": "In Uzbekistan and Central Asia, Project is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Project. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "In Uzbekistan and Central Asia, Project is the story most outlets are running (3 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Project. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     }
   ]
 };
