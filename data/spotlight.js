@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-01T01:52:22.916Z",
+  "updated": "2026-12-01T04:38:57.726Z",
   "week": "1 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "Labour must go further in tackling child poverty, UK voters say",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
+        "t": "Bella Modular customers hope for justice after damning creditors' report",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-01/bella-modular-creditors-report-reveals-debt/107447132"
       },
-      "why": "Bank is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Bank is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Anthropic"
       },
       "quiet": {
-        "t": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+        "t": "Labour must go further in tackling child poverty, UK voters say",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
       },
-      "why": "Anthropic is all over the news today (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Anthropic story (3 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Anthropic is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Anthropic story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
