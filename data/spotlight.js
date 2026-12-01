@@ -2,41 +2,41 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-01T14:13:11.184Z",
+  "updated": "2026-12-01T16:59:37.327Z",
   "week": "1 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+        "t": "Below-inflation public sector pay would be a 'disgrace', union says",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Huang"
+        "term": "Inflation"
       },
       "quiet": {
         "t": "Bella Modular customers hope for justice after damning creditors' report",
         "src": "ABC News Business",
         "u": "https://www.abc.net.au/news/2026-12-01/bella-modular-creditors-report-reveals-debt/107447132"
       },
-      "why": "Huang is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Huang story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "why": "Inflation is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Inflation story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     },
     {
       "loud": {
-        "t": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+        "t": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Bank"
+        "term": "Huang"
       },
       "quiet": {
         "t": "US Treasury Secretary likens Iran's record-low rial to Weimar Germany's hyperinflation",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/11/30/us-treasury-secretary-likens-irans-record-low-rial-to-weimar-germanys-hyperinflation"
       },
-      "why": "Bank is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "why": "Huang is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Huang story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
       "topic": "inflation"
     },
     {
