@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-01T20:05:51.621Z",
+  "updated": "2026-12-01T22:49:35.603Z",
   "week": "1 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Below-inflation public sector pay would be a 'disgrace', union says",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+        "t": "India’s economy expands 7.9%, making room for a central bank rate hike",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
         "n": 4,
-        "term": "Inflation"
+        "term": "Bank"
       },
       "quiet": {
         "t": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
       },
-      "why": "Inflation is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Bank is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
