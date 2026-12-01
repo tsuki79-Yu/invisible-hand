@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-01T04:38:57.726Z",
+  "updated": "2026-12-01T05:10:41.743Z",
   "week": "1 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+        "t": "US issues rare warning over risks of doing business in China",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
         "n": 3,
-        "term": "Anthropic"
+        "term": "China"
       },
       "quiet": {
         "t": "Labour must go further in tackling child poverty, UK voters say",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say"
       },
-      "why": "Anthropic is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Anthropic story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "China is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the China story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
