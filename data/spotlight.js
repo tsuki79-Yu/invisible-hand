@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T20:00:05.681Z",
+  "updated": "2026-12-02T22:55:51.519Z",
   "week": "2 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Below-inflation public sector pay would be a 'disgrace', union says",
+        "t": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Inflation"
+        "u": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "n": 5,
+        "term": "Huang"
       },
       "quiet": {
         "t": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
       },
-      "why": "Inflation is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Huang is all over the news today (5 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Huang story (5 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
