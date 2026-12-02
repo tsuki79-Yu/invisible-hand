@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T14:18:22.245Z",
+  "updated": "2026-12-02T17:08:23.440Z",
   "week": "2 December 2026",
   "picks": [
     {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Warren"
       },
       "quiet": {
+        "t": "Brazil's economy shrinks 0.4% in its first quarterly contraction in five years",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+      },
+      "why": "Warren is all over the news today (7 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Warren story (7 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
+    },
+    {
+      "loud": {
+        "t": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Huang"
+      },
+      "quiet": {
         "t": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
       },
-      "why": "Warren is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Warren story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Huang is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Huang story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
-    },
-    {
-      "loud": {
-        "t": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-        "n": 6,
-        "term": "Buffett"
-      },
-      "quiet": {
-        "t": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse"
-      },
-      "why": "Buffett is all over the news today (6 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Buffett story (6 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
     },
     {
       "loud": {
