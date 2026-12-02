@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T02:14:54.015Z",
+  "updated": "2026-12-02T04:45:26.071Z",
   "week": "2 December 2026",
   "picks": [
     {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Senate of Uzbekistan approves first law on mobilization",
-        "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/11/29/mobilization-law-uzbekistan/",
+        "t": "New Tashkent to become home to Uzbekistan’s largest football stadium",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/01/new-tashkent-to-become-home-to-uzbekistans-largest-football-stadium-63055",
         "n": 3,
-        "term": "Approves"
+        "term": "Football"
       },
       "quiet": {
         "t": "Kazakhstan’s Vegetable Oil Exporters Seek New Middle East Markets",
         "src": "Times of Central Asia",
         "u": "https://timesca.com/kazakhstan-vegetable-oil-exports-middle-east/"
       },
-      "why": "In Uzbekistan and Central Asia, Approves is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Approves. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "In Uzbekistan and Central Asia, Football is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Football. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     }
   ]
