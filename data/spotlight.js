@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T17:08:23.440Z",
+  "updated": "2026-12-02T20:00:05.681Z",
   "week": "2 December 2026",
   "picks": [
     {
@@ -10,7 +10,7 @@ window.IH_SPOTLIGHT = {
         "t": "Where will Warren Buffett's billions go?",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-        "n": 7,
+        "n": 8,
         "term": "Warren"
       },
       "quiet": {
@@ -18,25 +18,25 @@ window.IH_SPOTLIGHT = {
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
       },
-      "why": "Warren is all over the news today (7 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Warren story (7 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "why": "Warren is all over the news today (8 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Warren story (8 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
       "topic": "gdp"
     },
     {
       "loud": {
-        "t": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "t": "Below-inflation public sector pay would be a 'disgrace', union says",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Huang"
+        "term": "Inflation"
       },
       "quiet": {
         "t": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
       },
-      "why": "Huang is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Huang story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Inflation is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Inflation story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
