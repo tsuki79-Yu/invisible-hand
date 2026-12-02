@@ -2,14 +2,14 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T11:21:50.550Z",
+  "updated": "2026-12-02T14:18:22.245Z",
   "week": "2 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "t": "Where will Warren Buffett's billions go?",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
         "n": 7,
         "term": "Warren"
       },
@@ -24,36 +24,36 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Open second bank account in case of cyber shutdown, Britons told",
+        "t": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Bank"
+        "u": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+        "n": 6,
+        "term": "Buffett"
       },
       "quiet": {
-        "t": "Al Jazeera visits Tehran market as currency hits record low",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss"
+        "t": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse"
       },
-      "why": "Bank is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "Buffett is all over the news today (6 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Buffett story (6 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
     },
     {
       "loud": {
-        "t": "Senate approves extension of agricultural land lease terms to 49 years",
+        "t": "Uzbek citizens in Russia reminded to keep migration documents and payments up to date",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/11/30/senate-approves-extension-of-agricultural-land-lease-terms-to-49-years-62873",
-        "n": 3,
-        "term": "Agricultural"
+        "u": "https://kun.uz/en/news/2026/11/30/uzbek-citizens-in-russia-reminded-to-keep-migration-documents-and-payments-up-to-date-62839",
+        "n": 4,
+        "term": "Russia"
       },
       "quiet": {
         "t": "Central Bank to test digital UZS in 2028 before deciding on its launch",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/02/central-bank-to-test-digital-uzs-in-2028-before-deciding-on-its-launch-63194"
       },
-      "why": "In Uzbekistan and Central Asia, Agricultural is the story most outlets are running (3 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Back home, everyone's covering Agricultural. Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "why": "In Uzbekistan and Central Asia, Russia is the story most outlets are running (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Back home, everyone's covering Russia. Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
       "topic": "central-banks"
     }
   ]
