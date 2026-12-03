@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-03T02:28:58.879Z",
+  "updated": "2026-12-03T04:52:08.814Z",
   "week": "3 December 2026",
   "picks": [
     {
@@ -24,7 +24,7 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "t": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
         "n": 5,
