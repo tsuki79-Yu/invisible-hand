@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-03T05:18:01.968Z",
+  "updated": "2026-12-03T08:38:08.801Z",
   "week": "3 December 2026",
   "picks": [
     {
@@ -28,33 +28,33 @@ window.IH_SPOTLIGHT = {
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Huang"
+        "term": "Nvidia"
       },
       "quiet": {
         "t": "Brazil's economy shrinks 0.4% in its first quarterly contraction in five years",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
       },
-      "why": "Huang is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Huang story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "why": "Nvidia is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Nvidia story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
       "topic": "gdp"
     },
     {
       "loud": {
-        "t": "Uzbek citizens in Russia reminded to keep migration documents and payments up to date",
+        "t": "Uzbekistan's gold exports plunge 71.4% to $2.8 billion in 10 months",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/11/30/uzbek-citizens-in-russia-reminded-to-keep-migration-documents-and-payments-up-to-date-62839",
+        "u": "https://kun.uz/en/news/2026/12/01/uzbekistans-gold-exports-plunge-714-to-28-billion-in-10-months-63065",
         "n": 4,
-        "term": "Russia"
+        "term": "Exports"
       },
       "quiet": {
-        "t": "Central Bank to test digital UZS in 2028 before deciding on its launch",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/02/central-bank-to-test-digital-uzs-in-2028-before-deciding-on-its-launch-63194"
+        "t": "Khojiakbar Abdusamadov on Comparative Construction and Real Estate Law, Shared Construction Reform and Cross-Border Arbitration",
+        "src": "UzA",
+        "u": "https://uza.uz/en/posts/khojiakbar-abdusamadov-on-comparative-construction-and-real-estate-law-shared-construction-reform-and-cross-border-arbitration_949304"
       },
-      "why": "In Uzbekistan and Central Asia, Russia is the story most outlets are running (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Back home, everyone's covering Russia. Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "In Uzbekistan and Central Asia, Exports is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Back home, everyone's covering Exports. This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     }
   ]
 };
