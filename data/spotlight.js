@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-03T11:29:08.678Z",
+  "updated": "2026-12-03T14:20:08.452Z",
   "week": "3 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Warren"
       },
       "quiet": {
-        "t": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+        "t": "French bonds rally as pro-business David Lisnard gains in presidential polls",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/03/french-bonds-rally-as-pro-business-david-lisnard-gains-in-presidential-polls"
       },
-      "why": "Warren is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Warren story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Warren is all over the news today (8 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Warren story (8 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "topic": "markets"
     },
     {
       "loud": {
@@ -28,33 +28,33 @@ window.IH_SPOTLIGHT = {
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Huang"
+        "term": "China"
       },
       "quiet": {
-        "t": "Brazil's economy shrinks 0.4% in its first quarterly contraction in five years",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+        "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Huang is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Huang story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "China is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the China story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
-        "t": "Uzbekistan and Russia consider easing market access for pharmaceutical products",
+        "t": "Uzbekistan's electricity generation rises 8% as imports decline",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/03/uzbekistan-and-russia-consider-easing-market-access-for-pharmaceutical-products-63342",
+        "u": "https://kun.uz/en/news/2026/12/03/uzbekistans-electricity-generation-rises-8-as-imports-decline-63383",
         "n": 4,
-        "term": "Russia"
+        "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Kazakh Analysts Propose Regional AI Infrastructure Market for Turkic States",
-        "src": "Times of Central Asia",
-        "u": "https://timesca.com/kazakh-analysts-propose-regional-ai-market-for-turkic-states/"
+        "t": "First phase of 500 MW wind farm in Samarkand’s Bulungur district connected to national power grid",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/03/first-phase-of-500-mw-wind-farm-in-samarkands-bulungur-district-connected-to-national-power-grid-63359"
       },
-      "why": "In Uzbekistan and Central Asia, Russia is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Back home, everyone's covering Russia. This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     }
   ]
 };
