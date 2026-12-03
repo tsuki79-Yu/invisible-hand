@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-02T22:55:51.519Z",
-  "week": "2 December 2026",
+  "updated": "2026-12-03T02:28:58.879Z",
+  "week": "3 December 2026",
   "picks": [
     {
       "loud": {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Warren"
       },
       "quiet": {
-        "t": "Brazil's economy shrinks 0.4% in its first quarterly contraction in five years",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
+        "t": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Warren is all over the news today (8 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Warren story (8 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "Warren is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Warren story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
-        "t": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "t": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
         "n": 5,
         "term": "Huang"
       },
       "quiet": {
-        "t": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary"
+        "t": "Brazil's economy shrinks 0.4% in its first quarterly contraction in five years",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/02/brazils-economy-shrinks-04-in-its-first-quarterly-contraction-in-five-years"
       },
-      "why": "Huang is all over the news today (5 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Huang story (5 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Huang is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Huang story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
     },
     {
       "loud": {
