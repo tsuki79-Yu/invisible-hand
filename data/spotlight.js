@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T07:30:43.423Z",
+  "updated": "2026-12-04T10:16:08.976Z",
   "week": "4 December 2026",
   "picks": [
     {
@@ -24,36 +24,36 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Open second bank account in case of cyber shutdown, Britons told",
+        "t": "Bitcoin hits two-year low over AI encryption fears",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Bank"
+        "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "n": 5,
+        "term": "Bitcoin"
       },
       "quiet": {
-        "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+        "t": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+        "src": "European Central Bank",
+        "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
       },
-      "why": "Bank is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Bitcoin is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the Bitcoin story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "topic": "central-banks"
     },
     {
       "loud": {
-        "t": "Creative economy accounts for 5.6% of Uzbekistan’s GDP",
+        "t": "Uzbekistan and Malaysia push forward talks on trade agreements and investment projects",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/04/creative-economy-accounts-for-56-of-uzbekistans-gdp-63488",
+        "u": "https://kun.uz/en/news/2026/12/04/uzbekistan-and-malaysia-push-forward-talks-on-trade-agreements-and-investment-projects-63474",
         "n": 4,
-        "term": "Uzbekistans"
+        "term": "Investment"
       },
       "quiet": {
         "t": "First phase of 500 MW wind farm in Samarkand’s Bulungur district connected to national power grid",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/03/first-phase-of-500-mw-wind-farm-in-samarkands-bulungur-district-connected-to-national-power-grid-63359"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Back home, everyone's covering Investment. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     }
   ]
