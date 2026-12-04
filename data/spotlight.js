@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T10:16:08.976Z",
+  "updated": "2026-12-04T13:28:58.855Z",
   "week": "4 December 2026",
   "picks": [
     {
@@ -24,37 +24,37 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Bitcoin hits two-year low over AI encryption fears",
+        "t": "Decision on Rosebank oil field likely to be pushed into next year",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-        "n": 5,
-        "term": "Bitcoin"
+        "u": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Next"
       },
       "quiet": {
-        "t": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-        "src": "European Central Bank",
-        "u": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+        "t": "Petrol prices fall 16p in November in biggest monthly drop on record",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Bitcoin is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Bitcoin story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Next is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Next story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
-        "t": "Uzbekistan and Malaysia push forward talks on trade agreements and investment projects",
+        "t": "Creative economy accounted for 5.6% of Uzbekistan’s GDP in 2025",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/04/uzbekistan-and-malaysia-push-forward-talks-on-trade-agreements-and-investment-projects-63474",
+        "u": "https://kun.uz/en/news/2026/12/04/creative-economy-accounts-for-56-of-uzbekistans-gdp-63488",
         "n": 4,
-        "term": "Investment"
+        "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "First phase of 500 MW wind farm in Samarkand’s Bulungur district connected to national power grid",
+        "t": "Kashkadarya leads Uzbekistan in number of pensioners aged 100 and over",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/03/first-phase-of-500-mw-wind-farm-in-samarkands-bulungur-district-connected-to-national-power-grid-63359"
+        "u": "https://kun.uz/en/news/2026/12/04/kashkadarya-region-has-most-residents-aged-100-and-over-in-uzbekistan-63513"
       },
-      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Back home, everyone's covering Investment. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     }
   ]
 };
