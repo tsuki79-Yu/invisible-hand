@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T04:24:55.049Z",
+  "updated": "2026-12-04T07:30:43.423Z",
   "week": "4 December 2026",
   "picks": [
     {
@@ -24,26 +24,26 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Where will Warren Buffett's billions go?",
+        "t": "Open second bank account in case of cyber shutdown, Britons told",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Warren"
+        "term": "Bank"
       },
       "quiet": {
         "t": "Electricity grid operator boss resigns as government backs fresh leadership",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Warren is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Warren story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Bank is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
       "loud": {
-        "t": "Uzbekistan's electricity generation rises 8% as imports decline",
+        "t": "Creative economy accounts for 5.6% of Uzbekistan’s GDP",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/03/uzbekistans-electricity-generation-rises-8-as-imports-decline-63383",
+        "u": "https://kun.uz/en/news/2026/12/04/creative-economy-accounts-for-56-of-uzbekistans-gdp-63488",
         "n": 4,
         "term": "Uzbekistans"
       },
