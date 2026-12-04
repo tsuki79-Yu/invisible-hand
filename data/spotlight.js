@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T16:11:07.492Z",
+  "updated": "2026-12-04T19:15:17.282Z",
   "week": "4 December 2026",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+        "t": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
         "n": 6,
         "term": "Nvidia"
       },
       "quiet": {
-        "t": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss"
+        "t": "Rising energy prices: What are Europeans cutting back on to pay their bills?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/04/rising-energy-prices-in-europe-how-households-are-cutting-back-on-food-healthcare-and-heat"
       },
-      "why": "Nvidia is all over the news today (6 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Nvidia story (6 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Nvidia is all over the news today (6 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Nvidia story (6 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
