@@ -2,26 +2,9 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-03T22:49:47.851Z",
-  "week": "3 December 2026",
+  "updated": "2026-12-04T02:24:27.409Z",
+  "week": "4 December 2026",
   "picks": [
-    {
-      "loud": {
-        "t": "Where will Warren Buffett's billions go?",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-        "n": 8,
-        "term": "Warren"
-      },
-      "quiet": {
-        "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
-      },
-      "why": "Warren is all over the news today (8 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Warren story (8 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
-    },
     {
       "loud": {
         "t": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
@@ -31,13 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Nvidia"
       },
       "quiet": {
-        "t": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+        "t": "Why people see totally different social media comments",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Nvidia is all over the news today (6 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Nvidia story (6 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Nvidia is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Nvidia story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
+    },
+    {
+      "loud": {
+        "t": "Where will Warren Buffett's billions go?",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+        "n": 6,
+        "term": "Warren"
+      },
+      "quiet": {
+        "t": "Electricity grid operator boss resigns as government backs fresh leadership",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+      },
+      "why": "Warren is all over the news today (6 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Warren story (6 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
