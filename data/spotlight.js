@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T02:24:27.409Z",
+  "updated": "2026-12-04T03:58:51.989Z",
   "week": "4 December 2026",
   "picks": [
     {
@@ -27,7 +27,7 @@ window.IH_SPOTLIGHT = {
         "t": "Where will Warren Buffett's billions go?",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-        "n": 6,
+        "n": 4,
         "term": "Warren"
       },
       "quiet": {
@@ -35,8 +35,8 @@ window.IH_SPOTLIGHT = {
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Warren is all over the news today (6 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Warren story (6 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Warren is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Warren story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
