@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-05T07:20:19.592Z",
+  "updated": "2026-12-05T10:00:35.415Z",
   "week": "5 December 2026",
   "picks": [
     {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Nvidia"
       },
       "quiet": {
-        "t": "Electricity grid operator boss resigns as government backs fresh leadership",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+        "t": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss"
       },
-      "why": "Nvidia is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Nvidia story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Nvidia is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Nvidia story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
