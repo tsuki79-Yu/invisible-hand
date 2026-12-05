@@ -2,15 +2,15 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-04T21:58:14.450Z",
-  "week": "4 December 2026",
+  "updated": "2026-12-05T01:31:56.034Z",
+  "week": "5 December 2026",
   "picks": [
     {
       "loud": {
         "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-        "n": 7,
+        "n": 8,
         "term": "Jobs"
       },
       "quiet": {
@@ -18,25 +18,25 @@ window.IH_SPOTLIGHT = {
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Jobs is all over the news today (7 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Jobs story (7 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Jobs is all over the news today (8 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Jobs story (8 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
       "loud": {
-        "t": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "t": "OECD upgrades UK growth outlook but says inflation risks remain",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Nvidia"
+        "term": "Growth"
       },
       "quiet": {
         "t": "Electricity grid operator boss resigns as government backs fresh leadership",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Nvidia is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Nvidia story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Growth is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Growth story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
