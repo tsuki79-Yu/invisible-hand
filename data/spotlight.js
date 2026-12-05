@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-05T15:54:00.227Z",
+  "updated": "2026-12-05T18:59:21.055Z",
   "week": "5 December 2026",
   "picks": [
     {
@@ -10,7 +10,7 @@ window.IH_SPOTLIGHT = {
         "t": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-        "n": 7,
+        "n": 6,
         "term": "Jobs"
       },
       "quiet": {
@@ -18,8 +18,8 @@ window.IH_SPOTLIGHT = {
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Jobs is all over the news today (7 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Jobs story (7 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Jobs is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Jobs story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Growth"
       },
       "quiet": {
-        "t": "Federal Reserve Board announces approval of application by First Bancorp",
-        "src": "Federal Reserve",
-        "u": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+        "t": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss"
       },
-      "why": "Growth is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Growth story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Growth is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Growth story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
