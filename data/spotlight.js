@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-05T13:10:44.908Z",
+  "updated": "2026-12-05T15:54:00.227Z",
   "week": "5 December 2026",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "t": "OECD upgrades UK growth outlook but says inflation risks remain",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Nvidia"
+        "term": "Growth"
       },
       "quiet": {
-        "t": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
-        "src": "CBC Business",
-        "u": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss"
+        "t": "Federal Reserve Board announces approval of application by First Bancorp",
+        "src": "Federal Reserve",
+        "u": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
       },
-      "why": "Nvidia is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Nvidia story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "Growth is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the Growth story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "topic": "central-banks"
     },
     {
       "loud": {
