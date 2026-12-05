@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-05T18:59:21.055Z",
+  "updated": "2026-12-05T21:53:54.632Z",
   "week": "5 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Jobs"
       },
       "quiet": {
-        "t": "Chancellor confirms £1.2bn miners' pension cash move",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
+        "t": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss"
       },
-      "why": "Jobs is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Jobs story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Jobs is all over the news today (6 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Jobs story (6 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Growth"
       },
       "quiet": {
-        "t": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
-        "src": "CBC Business",
-        "u": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss"
+        "t": "Chancellor confirms £1.2bn miners' pension cash move",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Growth is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Growth story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "Growth is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Growth story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
