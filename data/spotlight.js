@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-06T09:59:15.235Z",
+  "updated": "2026-12-06T13:05:43.796Z",
   "week": "6 December 2026",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "OECD upgrades UK growth outlook but says inflation risks remain",
+        "t": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-        "n": 5,
-        "term": "Growth"
+        "u": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "n": 3,
+        "term": "Tech"
       },
       "quiet": {
-        "t": "Chancellor confirms £1.2bn miners' pension cash move",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
+        "t": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
       },
-      "why": "Growth is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Growth story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Tech is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Tech story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     },
     {
       "loud": {
