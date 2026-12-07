@@ -2,59 +2,59 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-07T07:43:53.060Z",
+  "updated": "2026-12-07T10:27:50.277Z",
   "week": "7 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "t": "Do you need a back-up bank account? Why millions of people already have one",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Coming"
+        "u": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Bank"
       },
       "quiet": {
-        "t": "Will more budget airlines go bankrupt and ticket prices go up?",
+        "t": "Warning ticket prices will rise if more budget airlines collapse",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Coming is all over the news today (3 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Coming story (3 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
-        "t": "Malaysia sends migrants back to war-torn Myanmar",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+        "t": "The powerful figures and detail behind Man City deception - over 958 pages",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
         "n": 3,
-        "term": "War"
+        "term": "City"
       },
       "quiet": {
-        "t": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+        "t": "Lufthansa offers €2.552bn for TAP as Portuguese government urges full, immediate privatisation",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio"
       },
-      "why": "War is all over the news today (3 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the War story (3 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "City is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the City story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
-        "t": "ADB approves $300 million loan to reform Uzbekistan's banking system and capital markets",
+        "t": "Uzbekistan's agricultural exports top $3 billion as sector shifts toward higher-value production",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/07/adb-approves-300-million-loan-to-reform-uzbekistans-banking-system-and-capital-markets-63790",
+        "u": "https://kun.uz/en/news/2026/12/07/uzbekistans-agricultural-exports-top-3-billion-as-sector-shifts-toward-higher-value-production-63823",
         "n": 4,
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan produces nearly 400,000 cars in 10 months, with BYD doubling output",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/07/uzbekistan-produces-nearly-400000-cars-in-10-months-with-byd-doubling-output-63789"
+        "t": "Uzbekistan to offer interest-free loans to high-yield cotton growers",
+        "src": "Daryo",
+        "u": "https://daryo.uz/en/2026/12/07/uzbekistan-to-offer-interest-free-loans-to-high-yield-cotton-growers/"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     }
   ]
 };
