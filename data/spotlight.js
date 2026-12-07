@@ -2,9 +2,26 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-07T16:18:00.503Z",
+  "updated": "2026-12-07T22:09:55.017Z",
   "week": "7 December 2026",
   "picks": [
+    {
+      "loud": {
+        "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Tesla"
+      },
+      "quiet": {
+        "t": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation"
+      },
+      "why": "Tesla is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Tesla story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
+    },
     {
       "loud": {
         "t": "Do you need a back-up bank account? Why millions of people already have one",
@@ -14,29 +31,12 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation"
+        "t": "Australia's mortgage borrowers under pressure in turbulent housing market",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
       },
-      "why": "Bank is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
-    },
-    {
-      "loud": {
-        "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Elon"
-      },
-      "quiet": {
-        "t": "Warning ticket prices will rise if more budget airlines collapse",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
-      },
-      "why": "Elon is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Elon story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
