@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-07T13:29:07.869Z",
+  "updated": "2026-12-07T16:18:00.503Z",
   "week": "7 December 2026",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "New 23-hour-a-day Wall Street trading kicks off",
+        "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
         "n": 3,
-        "term": "Trading"
+        "term": "Elon"
       },
       "quiet": {
-        "t": "Lufthansa offers €2.55 billion for TAP as Portuguese government urges full and immediate privatisation",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio"
+        "t": "Warning ticket prices will rise if more budget airlines collapse",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Trading is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Trading story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Elon is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Elon story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
