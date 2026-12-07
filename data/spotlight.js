@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-07T10:27:50.277Z",
+  "updated": "2026-12-07T13:29:07.869Z",
   "week": "7 December 2026",
   "picks": [
     {
@@ -14,46 +14,46 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "Warning ticket prices will rise if more budget airlines collapse",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+        "t": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation"
       },
-      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Bank is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
-        "t": "The powerful figures and detail behind Man City deception - over 958 pages",
+        "t": "New 23-hour-a-day Wall Street trading kicks off",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
         "n": 3,
-        "term": "City"
+        "term": "Trading"
       },
       "quiet": {
-        "t": "Lufthansa offers €2.552bn for TAP as Portuguese government urges full, immediate privatisation",
+        "t": "Lufthansa offers €2.55 billion for TAP as Portuguese government urges full and immediate privatisation",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/12/07/lufthansa-offers-2552bn-for-tap-as-portuguese-government-urges-full-immediate-privatisatio"
       },
-      "why": "City is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the City story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Trading is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trading story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
       "loud": {
-        "t": "Uzbekistan's agricultural exports top $3 billion as sector shifts toward higher-value production",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/07/uzbekistans-agricultural-exports-top-3-billion-as-sector-shifts-toward-higher-value-production-63823",
+        "t": "President of Uzbekistan to visit Miami on 14−15 December for G20 summit",
+        "src": "Gazeta.uz",
+        "u": "https://www.gazeta.uz/en/2026/12/07/g20-uzbekistan/",
         "n": 4,
-        "term": "Uzbekistans"
+        "term": "Summit"
       },
       "quiet": {
-        "t": "Uzbekistan to offer interest-free loans to high-yield cotton growers",
+        "t": "Uzbekistan to allocate $827,000 interest-free loans for fish farming holdings in each region",
         "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/07/uzbekistan-to-offer-interest-free-loans-to-high-yield-cotton-growers/"
+        "u": "https://daryo.uz/en/2026/12/07/uzbekistan-to-allocate-827-000-interest-free-loans-for-fish-farming-holdings-in-each-region/"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "why": "In Uzbekistan and Central Asia, Summit is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Summit. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     }
   ]
