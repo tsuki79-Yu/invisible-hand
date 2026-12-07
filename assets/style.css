@@ -552,3 +552,71 @@ footer a { color: var(--note); }
 .lw-real { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14.5px; }
 .lw-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
 @media (max-width: 820px) { .lw-story { grid-template-columns: minmax(0, 1fr); } .lw-stage-wrap { padding: 10px; } .lw-stage { padding: 8px; } }
+
+/* =================== Business cases =================== */
+.cs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+.cs-card { display: grid; gap: 8px; align-content: start; padding: 18px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); text-decoration: none; min-width: 0; position: relative; overflow: hidden; transition: border-color .15s, transform .15s; }
+.cs-card:hover { border-color: var(--note); transform: translateY(-2px); }
+.cs-card h3 { font-size: 20px; font-weight: 700; line-height: 1.2; }
+.cs-card p { font-size: 14.5px; color: var(--muted); }
+.cs-cardtop { display: flex; justify-content: space-between; align-items: center; }
+.cs-num { font: 800 30px/1 var(--f-display); color: var(--line); letter-spacing: -.03em; }
+.cs-co { font: 600 12px var(--f-data); color: var(--gold); text-transform: uppercase; letter-spacing: .08em; }
+.cs-meta { display: flex; gap: 10px; flex-wrap: wrap; font: 500 12px var(--f-data); color: var(--muted); margin-top: 4px; }
+.cs-done { color: var(--up); font-weight: 700; }
+.cs-head { margin-top: 10px; }
+.cs-steps { list-style: none; padding: 0; margin: 22px 0 14px; display: flex; gap: 6px; flex-wrap: wrap; counter-reset: none; }
+.cs-steps li { display: flex; align-items: center; gap: 6px; padding: 6px 12px 6px 6px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 13px; color: var(--muted); }
+.cs-steps li span { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font: 700 11px var(--f-data); }
+.cs-steps li.done { color: var(--note); } .cs-steps li.done span { background: var(--note); color: var(--surface); }
+.cs-steps li.on { color: var(--ink); border-color: var(--gold); background: var(--gold-soft); } .cs-steps li.on span { background: var(--gold); color: var(--surface); }
+.cs-card-step { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: clamp(18px, 3vw, 28px); display: grid; gap: 14px; animation: cs-in .35s ease-out; }
+@keyframes cs-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.cs-card-step h2 { font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -.02em; }
+.cs-text { font-size: 16.5px; line-height: 1.6; max-width: 70ch; }
+.cs-facts, .cs-take { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.cs-facts li, .cs-take li { padding: 10px 14px; border-radius: 10px; background: var(--surface-2); font-size: 15px; }
+.cs-take li { border-left: 4px solid var(--gold); }
+.cs-exhibit { background: var(--surface-2); border-radius: 12px; padding: 12px; max-width: 640px; }
+.cs-note { font-size: 14px; color: var(--muted); display: grid; gap: 4px; }
+.cs-q { font-size: 18px; font-weight: 600; }
+.cs-options { display: grid; gap: 8px; }
+.cs-opt { display: flex; gap: 12px; align-items: center; text-align: left; padding: 14px 16px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface); cursor: pointer; font: 500 15.5px var(--f-body); color: var(--ink); transition: border-color .15s, transform .15s; }
+.cs-opt span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font: 800 13px var(--f-data); flex-shrink: 0; }
+.cs-opt:hover:not(:disabled) { border-color: var(--note); transform: translateX(3px); }
+.cs-opt:disabled { cursor: default; }
+.cs-opt.right { border-color: var(--up); background: color-mix(in srgb, var(--up) 12%, var(--surface)); } .cs-opt.right span { background: var(--up); color: var(--surface); }
+.cs-opt.wrong { border-color: var(--down); background: color-mix(in srgb, var(--down) 10%, var(--surface)); } .cs-opt.wrong span { background: var(--down); color: var(--surface); }
+.cs-why { padding: 14px 16px; border-radius: 12px; background: var(--gold-soft); font-size: 15px; animation: cs-in .3s ease-out; }
+.cs-timeline { display: grid; gap: 0; border-left: 2px solid var(--line); margin-left: 8px; }
+.cs-timeline div { display: grid; grid-template-columns: 90px 1fr; gap: 12px; padding: 8px 0 8px 18px; position: relative; font-size: 15px; }
+.cs-timeline div::before { content: ""; position: absolute; left: -7px; top: 14px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.cs-timeline b { font-family: var(--f-data); color: var(--gold); }
+.cs-controls { margin-top: 14px; }
+.cs-controls #csNext { margin-left: auto; }
+.cs-after { margin-top: 14px; }
+.cs-after .link-btn { display: block; margin-top: 6px; }
+.cs-score { justify-self: start; padding: 10px 16px; border-radius: 999px; background: var(--note); color: var(--surface); font-weight: 700; animation: cs-in .4s ease-out; }
+.cs-tree { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.cs-node { display: grid; gap: 4px; padding: 14px; border-radius: 12px; border: 1.5px dashed var(--line); background: var(--surface-2); cursor: pointer; text-align: left; font: inherit; color: var(--ink); }
+.cs-node b { font-size: 15px; } .cs-node span { font-size: 12.5px; color: var(--muted); }
+.cs-node:hover { border-color: var(--note); }
+.cs-node.checked { border-style: solid; border-color: var(--line); background: var(--surface); }
+.cs-node.culprit { border-style: solid; border-color: var(--down); background: color-mix(in srgb, var(--down) 12%, var(--surface)); } .cs-node.culprit span { color: var(--down); font-weight: 700; }
+.cs-sizing { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.cs-sliders { display: grid; gap: 14px; }
+.cs-sliders label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.cs-sliders .lrow { display: flex; justify-content: space-between; gap: 8px; }
+.cs-sliders b { font: 600 13px var(--f-data); color: var(--note); }
+.cs-sliders input { width: 100%; accent-color: var(--note); }
+.cs-result { display: grid; gap: 10px; padding: 16px; border-radius: 14px; background: var(--surface-2); }
+.cs-result div { display: grid; gap: 2px; } .cs-result span { font-size: 12.5px; color: var(--muted); } .cs-result b { font: 700 20px var(--f-data); }
+.cs-result .cs-big b { font-size: 26px; color: var(--note); } .cs-result em { font-style: normal; font-size: 13px; color: var(--muted); }
+.cs-clubs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.cs-club { display: grid; gap: 6px; padding: 16px; border-radius: var(--r); border: 1px solid var(--gold); background: var(--gold-soft); }
+.cs-club span { font-size: 14px; color: var(--muted); }
+.cs-clublinks { display: flex; gap: 12px; flex-wrap: wrap; } .cs-clublinks a { color: var(--note); font-weight: 600; font-size: 14px; text-decoration: none; }
+@media (max-width: 720px) { .cs-tree { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cs-sizing { grid-template-columns: minmax(0, 1fr); } .cs-timeline div { grid-template-columns: 70px 1fr; } }
+
+/* Phones: room at the bottom so buttons can always scroll clear of Yu in the corner */
+@media (max-width: 600px) { main { padding-bottom: 130px; } .cs-controls, .lw-controls { padding-right: 84px; } }

@@ -30,6 +30,7 @@
     var h = (location.hash || '#today').slice(1);
     if (h.indexOf('topic-') === 0) return '/topic/' + h.slice(6);
     if (h.indexOf('law-') === 0) return '/law/' + h.slice(4);
+    if (h.indexOf('case-') === 0) return '/case/' + h.slice(5);
     return '/' + (h || 'today');
   }
   var last = '';

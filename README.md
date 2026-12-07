@@ -32,6 +32,8 @@ If the IMF data service is down, the updater uses its last saved copy (`data/imf
 |---|---|
 | Topics, history chains, papers, quizzes, films, resources | `assets/content.js` |
 | Laws & principles (animated picture stories) | `assets/laws.js` |
+| Business cases | `assets/cases.js` |
+| Student clubs shown under Cases | `data/community.js` |
 
 Edit any of these on GitHub with the pencil icon. The site updates within a minute or two.
 
@@ -58,7 +60,7 @@ Free plan: 250 messages a month. Until a key is added, Yu tells students sending
 Visits and engagement are counted anonymously with [GoatCounter](https://www.goatcounter.com): no cookies and no personal data. See them at **https://invisiblehand.goatcounter.com** (sign in with your GoatCounter account). The code is set in `data/config.js` (`goatcounter`); empty it to switch counting off. The counting itself is in `assets/stats.js`.
 
 - **Pages:** each section counts as a page: `/today`, `/learn`, `/topic/inflation`, `/laws`, `/law/commons`, `/news`, `/films`, `/library`.
-- **Events** (the "Events" part of the dashboard): `quiz-completed/…`, `history-finished/…`, `law-finished/…`, `yu-tour-started`, `feedback-sent`, `country/…`, `genz-mode-on`, `presentation-mode-on`, `search-used`.
+- **Events** (the "Events" part of the dashboard): `quiz-completed/…`, `history-finished/…`, `law-finished/…`, `yu-tour-started`, `feedback-sent`, `country/…`, `genz-mode-on`, `presentation-mode-on`, `search-used`, `case-finished/…`.
 - Visits from your own computer while testing (localhost) are not counted.
 
 ## Run the updaters yourself
