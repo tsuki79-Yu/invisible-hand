@@ -426,6 +426,7 @@
     var stage = el.querySelector('#lwStage');
     function show(i) {
       current.i = (i + l.slides.length) % l.slides.length;
+      if (current.i === l.slides.length - 1) { try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'law-finished/' + l.id, once: true } })); } catch (err) { /* old browser */ } }
       var s = l.slides[current.i];
       stage.innerHTML = svg(s.s()) + '<span class="lw-step">' + (current.i + 1) + ' / ' + l.slides.length + '</span>';
       el.querySelector('#lwCaption').textContent = L(s.c, s.g);

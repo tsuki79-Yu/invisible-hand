@@ -859,6 +859,7 @@
     $$('a', box).forEach(function (a) { a.addEventListener('click', function () { pickResult(sResults[+a.dataset.i]); }); });
   }
   function pickResult(r) {
+    try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'search-used', once: true } })); } catch (err) { /* old browser */ }
     if (!r) return;
     if (r.country) { setCountry(r.country); }
     if (r.chain) state.chainIdx[r.chain[0]] = r.chain[1];
@@ -921,7 +922,7 @@
 
   /* ---------------- Events ---------------- */
   document.addEventListener('change', function (e) {
-    if (e.target.id === 'countrySel') setCountry(e.target.value);
+    if (e.target.id === 'countrySel') { setCountry(e.target.value); try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'country/' + e.target.value } })); } catch (err) { /* old browser */ } }
     if (e.target.id === 'compareSel') { state.compare = e.target.value; store.set('compare', state.compare); renderToday(); }
   });
   // the logo beats like a heart when clicked or tapped
@@ -944,9 +945,9 @@
     if (b.dataset.nf) { state.newsFilter = b.dataset.nf; renderNews(); return; }
     if (b.dataset.ft) { state.filmTopic = b.dataset.ft; renderFilms(); return; }
     if (b.dataset.cite) { copyText(citation(b.dataset.cite)); return; }
-    if (b.dataset.lang) { state.lang = b.dataset.lang; store.set('lang', state.lang); rerender(); return; }
+    if (b.dataset.lang) { state.lang = b.dataset.lang; store.set('lang', state.lang); rerender(); if (state.lang === 'gz') { try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'genz-mode-on' } })); } catch (err) { /* old browser */ } } return; }
     if (b.id === 'shuffleBtn') { state.filmShift++; renderFilms(); return; }
-    if (b.id === 'seminarBtn') { document.body.classList.toggle('seminar'); renderToday(); return; }
+    if (b.id === 'seminarBtn') { document.body.classList.toggle('seminar'); renderToday(); if (document.body.classList.contains('seminar')) { try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'presentation-mode-on' } })); } catch (err) { /* old browser */ } } return; }
     if (b.id === 'openSearch') { openSearch(); return; }
     if (b.id === 'themeBtn') {
       var root = document.documentElement, cur = root.getAttribute('data-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');

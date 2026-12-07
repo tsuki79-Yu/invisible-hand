@@ -356,6 +356,7 @@
   }
   window.addEventListener('scroll', placeRing, { passive: true });
   function startTour() {
+    try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'yu-tour-started' } })); } catch (err) { /* old browser */ }
     touring = true; step = 0; hideBubble(); sleeping = false; setPose('idle');
     showStep();
   }
@@ -493,6 +494,7 @@
     hideBubble();
     flyLetter(delivery).then(function (result) {
       if (result === 'ok') {
+        try { document.dispatchEvent(new CustomEvent('ih:track', { detail: { name: 'feedback-sent' } })); } catch (err) { /* old browser */ }
         draft = { text: '', email: '', cat: 'idea' }; ss.set('yu:draft', draft);
         flash('cheer', 1600);
         say(L('Delivered! Thank you. The team reads every message.', 'Delivered! Thank youuu, the team reads every single one.'), { timeout: 6000 });
