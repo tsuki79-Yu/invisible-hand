@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-08T04:15:08.499Z",
+  "updated": "2026-12-08T07:28:04.168Z",
   "week": "8 December 2026",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Danfoss bets on data centre cooling as it completes takeover of Alfagomma",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/07/danfoss-bets-on-data-centre-cooling-as-it-completes-takeover-of-alfagomma",
+        "t": "Retail giant Woolworths websites down after new suspected cyberattack",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
         "n": 3,
-        "term": "Data"
+        "term": "Giant"
       },
       "quiet": {
-        "t": "Australia's mortgage borrowers under pressure in turbulent housing market",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
+        "t": "AI demand drives China trade surplus to record high – business live",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
       },
-      "why": "Data is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Data story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Giant is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Giant story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     },
     {
       "loud": {
