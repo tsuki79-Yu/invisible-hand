@@ -2,9 +2,26 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-08T07:28:04.168Z",
+  "updated": "2026-12-08T10:18:12.495Z",
   "week": "8 December 2026",
   "picks": [
+    {
+      "loud": {
+        "t": "New 23-hour-a-day Wall Street trading kicks off",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Trading"
+      },
+      "quiet": {
+        "t": "Japan's revised GDP shows economy contracted in third quarter",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter"
+      },
+      "why": "Trading is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Trading story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
+    },
     {
       "loud": {
         "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -24,23 +41,6 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Retail giant Woolworths websites down after new suspected cyberattack",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Giant"
-      },
-      "quiet": {
-        "t": "AI demand drives China trade surplus to record high – business live",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
-      },
-      "why": "Giant is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Giant story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
-    },
-    {
-      "loud": {
         "t": "President of Uzbekistan to visit Miami on 14−15 December for G20 summit",
         "src": "Gazeta.uz",
         "u": "https://www.gazeta.uz/en/2026/12/07/g20-uzbekistan/",
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Summit"
       },
       "quiet": {
-        "t": "Uzbekistan to allocate $827,000 interest-free loans for fish farming holdings in each region",
-        "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/07/uzbekistan-to-allocate-827-000-interest-free-loans-for-fish-farming-holdings-in-each-region/"
+        "t": "Uzbekistan plans easing customs procedures for individuals exporting commercial goods",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/08/uzbekistan-plans-easing-customs-procedures-for-individuals-exporting-commercial-goods-63944"
       },
-      "why": "In Uzbekistan and Central Asia, Summit is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Summit. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "In Uzbekistan and Central Asia, Summit is the story most outlets are running (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Summit. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     }
   ]
 };
