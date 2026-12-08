@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-07T22:09:55.017Z",
-  "week": "7 December 2026",
+  "updated": "2026-12-08T01:24:17.060Z",
+  "week": "8 December 2026",
   "picks": [
     {
       "loud": {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Do you need a back-up bank account? Why millions of people already have one",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Bank"
+        "t": "Danfoss bets on data centre cooling as it completes takeover of Alfagomma",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/07/danfoss-bets-on-data-centre-cooling-as-it-completes-takeover-of-alfagomma",
+        "n": 3,
+        "term": "Data"
       },
       "quiet": {
         "t": "Australia's mortgage borrowers under pressure in turbulent housing market",
         "src": "ABC News Business",
         "u": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
       },
-      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Data is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Data story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
