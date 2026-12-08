@@ -2,9 +2,26 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-08T10:18:12.495Z",
+  "updated": "2026-12-08T13:27:26.682Z",
   "week": "8 December 2026",
   "picks": [
+    {
+      "loud": {
+        "t": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "China"
+      },
+      "quiet": {
+        "t": "Japan's revised GDP shows economy contracted in third quarter",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter"
+      },
+      "why": "China is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the China story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
+    },
     {
       "loud": {
         "t": "New 23-hour-a-day Wall Street trading kicks off",
@@ -14,30 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Trading"
       },
       "quiet": {
-        "t": "Japan's revised GDP shows economy contracted in third quarter",
+        "t": "Europe's AI buildout faces growing water infrastructure investment gap",
         "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/08/japans-revised-gdp-shows-economy-contracted-in-third-quarter"
+        "u": "https://www.euronews.com/2026/12/08/europes-ai-buildout-faces-growing-water-infrastructure-investment-gap"
       },
-      "why": "Trading is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Trading story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
-    },
-    {
-      "loud": {
-        "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Tesla"
-      },
-      "quiet": {
-        "t": "Going out? In this economy? Gen Z opt for cheaper dates in time of high inflation",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/07/gen-z-dating-economy-inflation"
-      },
-      "why": "Tesla is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Tesla story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Trading is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trading story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
