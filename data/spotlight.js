@@ -2,32 +2,32 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T19:10:49.581Z",
+  "updated": "2026-12-09T22:20:41.179Z",
   "week": "9 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+        "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-        "n": 7,
-        "term": "China"
+        "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "n": 8,
+        "term": "Federal"
       },
       "quiet": {
         "t": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
       },
-      "why": "China is all over the news today (7 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the China story (7 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Federal is all over the news today (8 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Federal story (8 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
       "loud": {
-        "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-        "n": 6,
+        "t": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "n": 7,
         "term": "Trump"
       },
       "quiet": {
@@ -35,8 +35,8 @@ window.IH_SPOTLIGHT = {
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
