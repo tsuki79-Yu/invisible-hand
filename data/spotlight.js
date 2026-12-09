@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T13:45:53.577Z",
+  "updated": "2026-12-09T16:52:50.100Z",
   "week": "9 December 2026",
   "picks": [
     {
@@ -24,10 +24,10 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-        "n": 5,
+        "t": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "n": 6,
         "term": "Trump"
       },
       "quiet": {
@@ -35,8 +35,8 @@ window.IH_SPOTLIGHT = {
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (5 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (5 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Trump is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Trump story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Where will Uzbekistan spend its UZS 380 trillion republican budget in 2027?",
+        "t": "Deputy PM Jamshid Kuchkarov says Uzbekistan has eliminated poverty. Has it?",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/09/where-will-uzbekistan-spend-its-uzs-380-trillion-central-budget-in-2027-64076"
+        "u": "https://kun.uz/en/news/2026/12/09/deputy-pm-jamshid-kuchkarov-says-uzbekistan-has-eliminated-poverty-has-it-64128"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     }
   ]
 };
