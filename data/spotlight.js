@@ -2,14 +2,14 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T16:52:50.100Z",
+  "updated": "2026-12-09T19:10:49.581Z",
   "week": "9 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "t": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
         "n": 7,
         "term": "China"
       },
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Deputy PM Jamshid Kuchkarov says Uzbekistan has eliminated poverty. Has it?",
+        "t": "Where will Uzbekistan spend its UZS 380 trillion republican budget in 2027?",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/09/deputy-pm-jamshid-kuchkarov-says-uzbekistan-has-eliminated-poverty-has-it-64128"
+        "u": "https://kun.uz/en/news/2026/12/09/where-will-uzbekistan-spend-its-uzs-380-trillion-central-budget-in-2027-64076"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     }
   ]
 };
