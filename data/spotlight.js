@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T04:39:13.747Z",
+  "updated": "2026-12-09T07:55:11.156Z",
   "week": "9 December 2026",
   "picks": [
     {
@@ -10,7 +10,7 @@ window.IH_SPOTLIGHT = {
         "t": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-        "n": 6,
+        "n": 7,
         "term": "China"
       },
       "quiet": {
@@ -18,26 +18,26 @@ window.IH_SPOTLIGHT = {
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
       },
-      "why": "China is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the China story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "China is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the China story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
       "loud": {
-        "t": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
-        "src": "France 24 Business",
-        "u": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+        "t": "India to release bulk whisky held in trade tariff row",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Tech"
+        "term": "Trade"
       },
       "quiet": {
-        "t": "Peterson: Why this could be the last boring Fed meeting",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+        "t": "Rent increases slow as apartment vacancies hit highest mark since 1997, CMHC says",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/business/cmhc-rental-report-2026-9.7452602?cmp=rss"
       },
-      "why": "Tech is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Tech story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Trade is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Trade story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
