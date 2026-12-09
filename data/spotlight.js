@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T03:59:52.584Z",
+  "updated": "2026-12-09T04:39:13.747Z",
   "week": "9 December 2026",
   "picks": [
     {
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan plans easing customs procedures for individuals exporting commercial goods",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/08/uzbekistan-plans-easing-customs-procedures-for-individuals-exporting-commercial-goods-63944"
+        "t": "Uzbekistan plans $330mn investment in power infrastructure in 2027–2030",
+        "src": "Daryo",
+        "u": "https://daryo.uz/en/2026/12/09/uzbekistan-plans-330mn-investment-in-power-infrastructure-in-2027-2030/"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     }
   ]
 };
