@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T07:55:11.156Z",
+  "updated": "2026-12-09T10:55:25.179Z",
   "week": "9 December 2026",
   "picks": [
     {
@@ -24,33 +24,33 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "India to release bulk whisky held in trade tariff row",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+        "t": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
         "n": 4,
-        "term": "Trade"
+        "term": "Fed"
       },
       "quiet": {
-        "t": "Rent increases slow as apartment vacancies hit highest mark since 1997, CMHC says",
-        "src": "CBC Business",
-        "u": "https://www.cbc.ca/news/business/cmhc-rental-report-2026-9.7452602?cmp=rss"
+        "t": "Federal Reserve expected to raise interest rates",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/2026/12/09/nx-s1-6069514/federal-reserve-expected-to-raise-interest-rates"
       },
-      "why": "Trade is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Trade story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Fed is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the Fed story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "topic": "central-banks"
     },
     {
       "loud": {
-        "t": "Debt payments could consume nearly a quarter of Uzbekistan's budget revenue by 2029",
+        "t": "Middle East tensions could slow Uzbekistan’s economic growth and fuel inflation",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/07/debt-payments-could-consume-nearly-a-quarter-of-uzbekistans-budget-revenue-by-2029-63844",
+        "u": "https://kun.uz/en/news/2026/12/09/middle-east-tensions-could-slow-uzbekistans-economic-growth-and-fuel-inflation-64074",
         "n": 4,
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan plans $330mn investment in power infrastructure in 2027–2030",
-        "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/09/uzbekistan-plans-330mn-investment-in-power-infrastructure-in-2027-2030/"
+        "t": "Uzbekistan prepares to privatize state assets worth €7.6 billion",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/09/uzbekistan-prepares-to-privatize-state-assets-worth-eur76-billion-64075"
       },
       "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
       "whyGz": "Back home, everyone's covering Uzbekistans. This is the long game: investment and reforms decide how rich a country gets over decades.",
