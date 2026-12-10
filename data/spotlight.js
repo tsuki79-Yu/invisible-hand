@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T13:55:24.547Z",
+  "updated": "2026-12-10T16:45:25.851Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Federal"
       },
       "quiet": {
-        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        "t": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss"
       },
-      "why": "Federal is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Federal story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Federal is all over the news today (8 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Federal story (8 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
