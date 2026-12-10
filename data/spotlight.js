@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T10:50:46.617Z",
+  "updated": "2026-12-10T13:55:24.547Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Federal"
       },
       "quiet": {
-        "t": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
       },
-      "why": "Federal is all over the news today (8 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Federal story (8 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Federal is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Federal story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
@@ -31,30 +31,30 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+        "t": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Trump is all over the news today (7 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trump story (7 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
-        "t": "ADB raises Uzbekistan's 2026 growth forecast to 8%, sees 7.5% expansion in 2027",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/10/adb-raises-uzbekistans-2026-growth-forecast-to-8-sees-75-expansion-in-2027-64213",
+        "t": "How loans help fight poverty and what Uzbekistan gains from becoming IDA donor: Interview with World Bank managing director",
+        "src": "Gazeta.uz",
+        "u": "https://www.gazeta.uz/en/2026/12/09/interview-with-paschal-donohoe/",
         "n": 4,
-        "term": "Uzbekistans"
+        "term": "Poverty"
       },
       "quiet": {
-        "t": "Fitch revises Tashkent’s credit rating outlook to positive, affirms rating at ‘BB-’",
+        "t": "Uzbekistan plans to introduce AI into participatory budgeting from 2027",
         "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/10/fitch-revises-tashkents-credit-rating-outlook-to-positive-affirms-rating-at-bb/"
+        "u": "https://daryo.uz/en/2026/12/10/uzbekistan-plans-to-introduce-ai-into-participatory-budgeting-from-2027/"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "In Uzbekistan and Central Asia, Poverty is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Poverty. Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     }
   ]
 };
