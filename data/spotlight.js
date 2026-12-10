@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T01:47:47.917Z",
+  "updated": "2026-12-10T04:21:05.551Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -24,7 +24,7 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
         "n": 7,
