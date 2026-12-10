@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T04:55:35.058Z",
+  "updated": "2026-12-10T08:02:27.389Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "t": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
         "n": 7,
-        "term": "China"
+        "term": "Trump"
       },
       "quiet": {
-        "t": "Turning empty offices into apartments could yield thousands of homes",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032"
+        "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
       },
-      "why": "China is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the China story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
