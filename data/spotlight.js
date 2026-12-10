@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-09T22:20:41.179Z",
-  "week": "9 December 2026",
+  "updated": "2026-12-10T01:47:47.917Z",
+  "week": "10 December 2026",
   "picks": [
     {
       "loud": {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "t": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
         "n": 7,
-        "term": "Trump"
+        "term": "China"
       },
       "quiet": {
-        "t": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        "t": "Turning empty offices into apartments could yield thousands of homes",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-10/new-ahuri-research-on-benefits-of-converting-offices-to-homes/107475032"
       },
-      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "why": "China is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the China story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
       "topic": "markets"
     },
     {
