@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T08:02:27.389Z",
+  "updated": "2026-12-10T10:50:46.617Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -41,20 +41,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Uzbekistan's international reserves fall by $13.4 billion in three months as gold prices slide",
+        "t": "ADB raises Uzbekistan's 2026 growth forecast to 8%, sees 7.5% expansion in 2027",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/09/uzbekistans-international-reserves-fall-by-134-billion-in-three-months-as-gold-prices-slide-64083",
+        "u": "https://kun.uz/en/news/2026/12/10/adb-raises-uzbekistans-2026-growth-forecast-to-8-sees-75-expansion-in-2027-64213",
         "n": 4,
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Where will Uzbekistan spend its UZS 380 trillion republican budget in 2027?",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/09/where-will-uzbekistan-spend-its-uzs-380-trillion-central-budget-in-2027-64076"
+        "t": "Fitch revises Tashkent’s credit rating outlook to positive, affirms rating at ‘BB-’",
+        "src": "Daryo",
+        "u": "https://daryo.uz/en/2026/12/10/fitch-revises-tashkents-credit-rating-outlook-to-positive-affirms-rating-at-bb/"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     }
   ]
 };
