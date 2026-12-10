@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-10T19:34:18.351Z",
+  "updated": "2026-12-10T22:24:11.708Z",
   "week": "10 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Federal"
       },
       "quiet": {
-        "t": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
         "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
       },
-      "why": "Federal is all over the news today (8 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Federal story (8 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Federal is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Federal story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
@@ -31,29 +31,29 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        "t": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
       },
-      "why": "Trump is all over the news today (7 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Trump story (7 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "topic": "markets"
     },
     {
       "loud": {
-        "t": "How loans help fight poverty and what Uzbekistan gains from becoming IDA donor: Interview with World Bank managing director",
-        "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/09/interview-with-paschal-donohoe/",
+        "t": "ADB raises Uzbekistan's 2026 growth forecast to 8%, sees 7.5% expansion in 2027",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/10/adb-raises-uzbekistans-2026-growth-forecast-to-8-sees-75-expansion-in-2027-64213",
         "n": 4,
-        "term": "Bank"
+        "term": "Adb"
       },
       "quiet": {
         "t": "Uzbekistan plans to introduce AI into participatory budgeting from 2027",
         "src": "Daryo",
         "u": "https://daryo.uz/en/2026/12/10/uzbekistan-plans-to-introduce-ai-into-participatory-budgeting-from-2027/"
       },
-      "why": "In Uzbekistan and Central Asia, Bank is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Back home, everyone's covering Bank. Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "In Uzbekistan and Central Asia, Adb is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Adb. Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     }
   ]
