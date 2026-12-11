@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-11T13:46:38.825Z",
+  "updated": "2026-12-11T16:39:57.007Z",
   "week": "11 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "US inflation steady at 3.7% - here's what is happening with prices",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-        "n": 6,
-        "term": "Inflation"
+        "t": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+        "n": 5,
+        "term": "Bank"
       },
       "quiet": {
         "t": "Economist discusses latest Consumer Price Index report",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
       },
-      "why": "Inflation is all over the news today (6 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Inflation story (6 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "why": "Bank is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Bank story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
       "topic": "inflation"
     },
     {
