@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-11T10:48:46.272Z",
+  "updated": "2026-12-11T13:46:38.825Z",
   "week": "11 December 2026",
   "picks": [
     {
@@ -14,9 +14,9 @@ window.IH_SPOTLIGHT = {
         "term": "Federal"
       },
       "quiet": {
-        "t": "UK economy stalled in October as consumers faced higher energy costs",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs"
+        "t": "Will this law lower your electricity bill?",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
       },
       "why": "Federal is all over the news today (8 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
       "whyGz": "Everyone's on the Federal story (8 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
@@ -31,19 +31,19 @@ window.IH_SPOTLIGHT = {
         "term": "Inflation"
       },
       "quiet": {
-        "t": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
+        "t": "Economist discusses latest Consumer Price Index report",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
       },
-      "why": "Inflation is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Inflation story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Inflation is all over the news today (6 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Inflation story (6 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
-        "t": "Uzbekistan's Javokhir Sindarov takes world chess crown",
+        "t": "Buyers to receive direct ownership of new apartments under Uzbekistan’s escrow system",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/11/uzbekistans-javokhir-sindarov-takes-world-chess-crown-64286",
+        "u": "https://kun.uz/en/news/2026/12/11/buyers-to-receive-direct-ownership-of-new-apartments-under-uzbekistans-escrow-system-64397",
         "n": 4,
         "term": "Uzbekistans"
       },
