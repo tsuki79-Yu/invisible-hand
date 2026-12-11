@@ -2,26 +2,9 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-11T19:30:33.850Z",
+  "updated": "2026-12-11T22:15:10.014Z",
   "week": "11 December 2026",
   "picks": [
-    {
-      "loud": {
-        "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-        "n": 5,
-        "term": "Federal"
-      },
-      "quiet": {
-        "t": "Will this law lower your electricity bill?",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
-      },
-      "why": "Federal is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Federal story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
-    },
     {
       "loud": {
         "t": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
@@ -31,12 +14,29 @@ window.IH_SPOTLIGHT = {
         "term": "Pay"
       },
       "quiet": {
+        "t": "Will this law lower your electricity bill?",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
+      },
+      "why": "Pay is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Pay story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
+    },
+    {
+      "loud": {
+        "t": "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+        "n": 4,
+        "term": "Bank"
+      },
+      "quiet": {
         "t": "Economist discusses latest Consumer Price Index report",
         "src": "NPR Economy",
         "u": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report"
       },
-      "why": "Pay is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Pay story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "why": "Bank is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
       "topic": "inflation"
     },
     {
