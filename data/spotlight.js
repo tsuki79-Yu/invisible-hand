@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-11T04:15:53.704Z",
+  "updated": "2026-12-11T04:46:56.794Z",
   "week": "11 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Federal"
       },
       "quiet": {
-        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        "t": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
       },
-      "why": "Federal is all over the news today (8 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Federal story (8 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Federal is all over the news today (8 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Federal story (8 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "topic": "markets"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "Green and fossil subsidies face scrutiny as Treasury swings the axe",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-10/diesel-credits-or-battery-rebate-where-the-myefo-axe-could-fall/107474240"
+        "t": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "src": "CNBC",
+        "u": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
       },
-      "why": "Trump is all over the news today (7 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (7 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Trump is all over the news today (7 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Trump story (7 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
