@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-11T07:56:16.193Z",
+  "updated": "2026-12-11T10:48:46.272Z",
   "week": "11 December 2026",
   "picks": [
     {
@@ -48,9 +48,9 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan plans to introduce AI into participatory budgeting from 2027",
-        "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/10/uzbekistan-plans-to-introduce-ai-into-participatory-budgeting-from-2027/"
+        "t": "Uzbekistan to introduce digital system for tracking energy consumption and savings",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/11/uzbekistan-to-introduce-digital-system-for-tracking-energy-consumption-and-savings-64373"
       },
       "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
       "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
