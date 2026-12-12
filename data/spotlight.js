@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-12T19:18:55.287Z",
+  "updated": "2026-12-12T22:22:12.918Z",
   "week": "12 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "t": "Stellantis, Unifor, Ontario, federal government sign 3-year deal to redevelop Brampton assembly plant",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
         "n": 3,
-        "term": "Iran"
+        "term": "Federal"
       },
       "quiet": {
         "t": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
       },
-      "why": "Iran is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Iran story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Federal is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Federal story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
