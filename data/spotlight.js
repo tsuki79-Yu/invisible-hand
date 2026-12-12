@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-12T10:28:55.315Z",
+  "updated": "2026-12-12T13:26:12.658Z",
   "week": "12 December 2026",
   "picks": [
     {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Buyers to receive direct ownership of new apartments under Uzbekistan’s escrow system",
+        "t": "ADB proposes Uzbekistan join Asian Development Fund as donor",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/11/buyers-to-receive-direct-ownership-of-new-apartments-under-uzbekistans-escrow-system-64397",
+        "u": "https://kun.uz/en/news/2026/12/12/adb-proposes-uzbekistan-join-asian-development-fund-as-donor-64540",
         "n": 4,
-        "term": "Uzbekistans"
+        "term": "Adb"
       },
       "quiet": {
         "t": "Cold weather and atmospheric inversion could worsen air pollution in Tashkent",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/12/cold-weather-and-atmospheric-inversion-could-worsen-air-pollution-in-tashkent-64527"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "In Uzbekistan and Central Asia, Adb is the story most outlets are running (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Back home, everyone's covering Adb. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     }
   ]
