@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-12T13:26:12.658Z",
+  "updated": "2026-12-12T16:16:44.075Z",
   "week": "12 December 2026",
   "picks": [
     {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "Will this law lower your electricity bill?",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill"
+        "t": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss"
       },
-      "why": "Bank is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Bank is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
-        "t": "US inflation steady at 3.7% - here's what is happening with prices",
+        "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Inflation"
+        "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "n": 3,
+        "term": "Iran"
       },
       "quiet": {
-        "t": "US stocks tumble amid fears over AI overspending and higher interest rates",
+        "t": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
         "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise"
+        "u": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
       },
-      "why": "Inflation is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Iran is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Iran story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
