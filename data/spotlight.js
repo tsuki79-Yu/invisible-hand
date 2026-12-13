@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-13T08:04:11.085Z",
+  "updated": "2026-12-13T10:35:21.424Z",
   "week": "13 December 2026",
   "picks": [
     {
@@ -21,23 +21,6 @@ window.IH_SPOTLIGHT = {
       "why": "Bank is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
       "whyGz": "Everyone's on the Bank story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
-    },
-    {
-      "loud": {
-        "t": "Oil price falls to lowest since August on US-Iran war peace hopes",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Iran"
-      },
-      "quiet": {
-        "t": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england"
-      },
-      "why": "Iran is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Iran story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
     },
     {
       "loud": {
