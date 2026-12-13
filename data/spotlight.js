@@ -2,14 +2,14 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-13T13:31:04.369Z",
+  "updated": "2026-12-13T16:15:04.214Z",
   "week": "13 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Uzbekistan upgrades heating and widens access to early education with World Bank support",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/13/uzbekistan-upgrades-heating-and-widens-access-to-early-education-with-world-bank-support",
+        "t": "Bank of England expected to raise interest rates for second month in row",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
         "n": 4,
         "term": "Bank"
       },
