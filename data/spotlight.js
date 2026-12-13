@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-13T16:15:04.214Z",
+  "updated": "2026-12-13T19:17:18.728Z",
   "week": "13 December 2026",
   "picks": [
     {
@@ -14,9 +14,9 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "India, Canada announce trade deal: How do they each gain?",
+        "t": "India and Canada strike landmark trade deal after years of tensions",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss"
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
       },
       "why": "Bank is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
       "whyGz": "Everyone's on the Bank story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
