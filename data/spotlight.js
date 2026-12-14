@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-14T19:32:26.445Z",
+  "updated": "2026-12-14T22:15:03.053Z",
   "week": "14 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "t": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Inflation"
+        "term": "North"
       },
       "quiet": {
         "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
       },
-      "why": "Inflation is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "why": "North is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the North story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
       "topic": "central-banks"
     },
     {
