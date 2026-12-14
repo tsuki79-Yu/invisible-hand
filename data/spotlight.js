@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-14T01:48:27.050Z",
+  "updated": "2026-12-14T04:23:13.735Z",
   "week": "14 December 2026",
   "picks": [
     {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Turkmenistan Looks to Expand Electricity Exports to Afghanistan",
-        "src": "Times of Central Asia",
-        "u": "https://timesca.com/turkmenistan-looks-to-expand-electricity-exports-to-afghanistan/",
+        "t": "Buyers to receive direct ownership of new apartments under Uzbekistan’s escrow system",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/11/buyers-to-receive-direct-ownership-of-new-apartments-under-uzbekistans-escrow-system-64397",
         "n": 3,
-        "term": "Expand"
+        "term": "Uzbekistans"
       },
       "quiet": {
         "t": "Cold weather and atmospheric inversion could worsen air pollution in Tashkent",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/12/cold-weather-and-atmospheric-inversion-could-worsen-air-pollution-in-tashkent-64527"
       },
-      "why": "In Uzbekistan and Central Asia, Expand is the story most outlets are running (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Back home, everyone's covering Expand. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     }
   ]
