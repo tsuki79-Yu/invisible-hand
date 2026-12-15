@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T01:46:59.388Z",
+  "updated": "2026-12-15T04:13:00.526Z",
   "week": "15 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "US lawmakers, advocates push for reforms to prevent military suicides",
+        "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss"
+        "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
       },
-      "why": "Bank is all over the news today (5 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Bank story (5 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Bank is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Bank story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Euro"
       },
       "quiet": {
-        "t": "Trade wars, real wars and the economics of the G20",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+        "t": "US lawmakers, advocates push for reforms to prevent military suicides",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss"
       },
-      "why": "Euro is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Euro story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "Euro is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Euro story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
