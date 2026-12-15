@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T13:48:08.096Z",
+  "updated": "2026-12-15T16:45:27.953Z",
   "week": "15 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Should India's bank customers be worried about their money?",
+        "t": "BP agrees $3.6bn deal to exit North Sea after 60 years",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Bank"
+        "term": "North"
       },
       "quiet": {
         "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
       },
-      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "North is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the North story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
