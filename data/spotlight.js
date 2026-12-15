@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T16:45:27.953Z",
+  "updated": "2026-12-15T19:31:34.939Z",
   "week": "15 December 2026",
   "picks": [
     {
@@ -14,9 +14,9 @@ window.IH_SPOTLIGHT = {
         "term": "Euro"
       },
       "quiet": {
-        "t": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
+        "t": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
         "src": "The Guardian",
-        "u": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly"
+        "u": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living"
       },
       "why": "Euro is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
       "whyGz": "Everyone's on the Euro story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "t": "US signs trade deals with Vietnam and India at G20",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "North"
+        "term": "G20"
       },
       "quiet": {
-        "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        "t": "SA businesses hunt savings with 'cheaper serviettes' and offshoring",
+        "src": "ABC News Business",
+        "u": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974"
       },
-      "why": "North is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the North story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "G20 is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the G20 story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
