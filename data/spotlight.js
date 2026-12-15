@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T08:01:51.306Z",
+  "updated": "2026-12-15T10:52:17.485Z",
   "week": "15 December 2026",
   "picks": [
     {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Shavkat Mirziyoyev discusses expanding trade, investment and financial cooperation with UK Prime Minister Andy Burnham",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/15/shavkat-mirziyoyev-discusses-expanding-trade-investment-and-financial-cooperation-with-uk-prime-minister-andy-burnham-64862",
+        "t": "Uzbekistan proposes creating G20 partnership platform with emerging middle powers",
+        "src": "Gazeta.uz",
+        "u": "https://www.gazeta.uz/en/2026/12/15/g20-speech/",
         "n": 4,
-        "term": "Investment"
+        "term": "G20"
       },
       "quiet": {
         "t": "JBIC eyes investments in Uzbekistan's new Tashkent airport and railway infrastructure",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/15/jbic-eyes-investments-in-uzbekistans-new-tashkent-airport-and-railway-infrastructure-64811"
       },
-      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Back home, everyone's covering Investment. This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "In Uzbekistan and Central Asia, G20 is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Back home, everyone's covering G20. This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     }
   ]
