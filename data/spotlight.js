@@ -2,15 +2,32 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T10:52:17.485Z",
+  "updated": "2026-12-15T13:48:08.096Z",
   "week": "15 December 2026",
   "picks": [
+    {
+      "loud": {
+        "t": "First major redesign of euro banknotes revealed",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+        "n": 5,
+        "term": "Euro"
+      },
+      "quiet": {
+        "t": "Can Andy Burnham’s 10-year plan fix the cost of living crisis? | Politics Weekly",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/politics/video/2026/dec/14/can-andy-burnhams-10-year-plan-fix-the-cost-of-living-crisis-politics-weekly"
+      },
+      "why": "Euro is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Euro story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
+    },
     {
       "loud": {
         "t": "Should India's bank customers be worried about their money?",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-        "n": 5,
+        "n": 4,
         "term": "Bank"
       },
       "quiet": {
@@ -18,43 +35,26 @@ window.IH_SPOTLIGHT = {
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
       },
-      "why": "Bank is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Bank story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Bank is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Bank story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
       "loud": {
-        "t": "Storks and kingfishers to feature on redesigned euro banknotes",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-        "n": 4,
-        "term": "Euro"
-      },
-      "quiet": {
-        "t": "UK wage growth grinds to halt and unemployment rises",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates"
-      },
-      "why": "Euro is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Euro story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
-    },
-    {
-      "loud": {
-        "t": "Uzbekistan proposes creating G20 partnership platform with emerging middle powers",
-        "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/15/g20-speech/",
-        "n": 4,
-        "term": "G20"
-      },
-      "quiet": {
-        "t": "JBIC eyes investments in Uzbekistan's new Tashkent airport and railway infrastructure",
+        "t": "US and Uzbekistan plan $250 million joint investment holding",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/15/jbic-eyes-investments-in-uzbekistans-new-tashkent-airport-and-railway-infrastructure-64811"
+        "u": "https://kun.uz/en/news/2026/12/15/us-and-uzbekistan-plan-250-million-joint-investment-holding-64930",
+        "n": 4,
+        "term": "Joint"
       },
-      "why": "In Uzbekistan and Central Asia, G20 is the story most outlets are running (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Back home, everyone's covering G20. This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "quiet": {
+        "t": "Uzbekistan approves 2027 state budget with additional funding for social programs",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/15/uzbekistan-approves-2027-state-budget-with-additional-funding-for-social-programs-64955"
+      },
+      "why": "In Uzbekistan and Central Asia, Joint is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Joint. Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     }
   ]
 };
