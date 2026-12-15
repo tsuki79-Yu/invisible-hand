@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-14T22:15:03.053Z",
-  "week": "14 December 2026",
+  "updated": "2026-12-15T01:46:59.388Z",
+  "week": "15 December 2026",
   "picks": [
     {
       "loud": {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
+        "t": "US lawmakers, advocates push for reforms to prevent military suicides",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss"
+      },
+      "why": "Bank is all over the news today (5 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Bank story (5 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
+    },
+    {
+      "loud": {
+        "t": "Storks and kingfishers to feature on redesigned euro banknotes",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+        "n": 4,
+        "term": "Euro"
+      },
+      "quiet": {
         "t": "Trade wars, real wars and the economics of the G20",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Bank is all over the news today (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Bank story (5 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "Euro is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Euro story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
-    },
-    {
-      "loud": {
-        "t": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "North"
-      },
-      "quiet": {
-        "t": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-      },
-      "why": "North is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the North story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
     },
     {
       "loud": {
