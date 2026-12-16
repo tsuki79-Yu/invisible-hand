@@ -2,25 +2,25 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-16T09:57:19.970Z",
+  "updated": "2026-12-16T12:59:35.500Z",
   "week": "16 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "UK inflation rate remains at 3.6%",
+        "t": "US signs trade deals with Vietnam and India at G20",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Inflation"
+        "term": "Trade"
       },
       "quiet": {
-        "t": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living"
+        "t": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss"
       },
-      "why": "Inflation is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Inflation story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Trade is all over the news today (5 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trade story (5 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Euro"
       },
       "quiet": {
-        "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        "t": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living"
       },
-      "why": "Euro is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Euro story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Euro is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Euro story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
@@ -48,9 +48,9 @@ window.IH_SPOTLIGHT = {
         "term": "G20"
       },
       "quiet": {
-        "t": "Central Bank keeps key rate unchanged at 14% as inflation risks persist",
+        "t": "Uzbekistan’s household inflation expectations remain at 9.1% in November",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/16/central-bank-keeps-key-rate-unchanged-at-14-as-inflation-risks-persist-65093"
+        "u": "https://kun.uz/en/news/2026/12/16/uzbekistans-household-inflation-expectations-remain-at-91-in-november-65119"
       },
       "why": "In Uzbekistan and Central Asia, G20 is the story most outlets are running (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
       "whyGz": "Back home, everyone's covering G20. Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
