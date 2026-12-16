@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-16T03:49:19.789Z",
+  "updated": "2026-12-16T07:00:34.661Z",
   "week": "16 December 2026",
   "picks": [
     {
@@ -31,9 +31,9 @@ window.IH_SPOTLIGHT = {
         "term": "Trade"
       },
       "quiet": {
-        "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        "t": "Rent control in Europe: Who decides how much your landlord can raise your rent and how often?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/16/rent-control-in-europe-who-decides-how-much-your-landlord-can-raise-your-rent-and-how-ofte"
       },
       "why": "Trade is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
       "whyGz": "Everyone's on the Trade story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
@@ -41,9 +41,9 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Uzbekistan proposes creating G20 partnership platform with emerging middle powers",
+        "t": "Uzbekistan proposes G20 countries peaceful nuclear energy partnership in Central Asia",
         "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/15/g20-speech/",
+        "u": "https://www.gazeta.uz/en/2026/12/16/partnership/",
         "n": 5,
         "term": "G20"
       },
