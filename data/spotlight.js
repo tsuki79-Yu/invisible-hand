@@ -2,26 +2,9 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-16T15:47:38.456Z",
+  "updated": "2026-12-16T18:50:57.062Z",
   "week": "16 December 2026",
   "picks": [
-    {
-      "loud": {
-        "t": "First major redesign of euro banknotes revealed",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-        "n": 5,
-        "term": "Euro"
-      },
-      "quiet": {
-        "t": "Index-linked Treasury Stock",
-        "src": "Bank of England",
-        "u": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
-      },
-      "why": "Euro is all over the news today (5 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Euro story (5 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
-    },
     {
       "loud": {
         "t": "US signs trade deals with Vietnam and India at G20",
@@ -31,13 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Trade"
       },
       "quiet": {
-        "t": "AI Exposure and the Rise of Labor Market Pessimism",
-        "src": "Liberty Street Economics (NY Fed)",
-        "u": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+        "t": "Airport privatization closer to reality after Ottawa tables new oversight measures",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss"
       },
-      "why": "Trade is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Trade story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "Trade is all over the news today (5 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Trade story (5 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
+    },
+    {
+      "loud": {
+        "t": "EU households could face record gas bills in 2027 even as wholesale prices ease",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/16/eu-households-could-face-record-gas-bills-in-2027-even-as-wholesale-prices-ease",
+        "n": 4,
+        "term": "Gas"
+      },
+      "quiet": {
+        "t": "Index-linked Treasury Stock",
+        "src": "Bank of England",
+        "u": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+      },
+      "why": "Gas is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Gas story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "topic": "markets"
     },
     {
       "loud": {
