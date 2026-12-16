@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-15T22:23:17.271Z",
-  "week": "15 December 2026",
+  "updated": "2026-12-16T01:20:47.244Z",
+  "week": "16 December 2026",
   "picks": [
     {
       "loud": {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "t": "US signs trade deals with Vietnam and India at G20",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Cyber"
+        "term": "Trade"
       },
       "quiet": {
         "t": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
       },
-      "why": "Cyber is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Cyber story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Trade is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Trade story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
