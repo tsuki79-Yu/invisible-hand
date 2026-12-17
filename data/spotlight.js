@@ -2,15 +2,15 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-17T15:47:13.986Z",
+  "updated": "2026-12-17T18:51:12.608Z",
   "week": "17 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
+        "t": "Bank of England leaves interest rates on hold at 4%",
         "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-        "n": 6,
+        "u": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "n": 7,
         "term": "Bank"
       },
       "quiet": {
@@ -18,8 +18,8 @@ window.IH_SPOTLIGHT = {
         "src": "CNBC",
         "u": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
       },
-      "why": "Bank is all over the news today (6 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Bank story (6 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "why": "Bank is all over the news today (7 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the Bank story (7 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
       "topic": "central-banks"
     },
     {
