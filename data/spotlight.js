@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-16T21:45:46.700Z",
-  "week": "16 December 2026",
+  "updated": "2026-12-17T01:02:13.299Z",
+  "week": "17 December 2026",
   "picks": [
     {
       "loud": {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Trade"
       },
       "quiet": {
-        "t": "Airport privatization closer to reality after Ottawa tables new oversight measures",
-        "src": "CBC Business",
-        "u": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss"
+        "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Trade is all over the news today (5 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Trade story (5 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Trade is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Trade story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Gas"
       },
       "quiet": {
-        "t": "Index-linked Treasury Stock",
-        "src": "Bank of England",
-        "u": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+        "t": "Airport privatization closer to reality after Ottawa tables new oversight measures",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss"
       },
-      "why": "Gas is all over the news today (4 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Gas story (4 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Gas is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Gas story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
