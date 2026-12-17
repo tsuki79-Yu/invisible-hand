@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-17T01:02:13.299Z",
+  "updated": "2026-12-17T03:20:04.018Z",
   "week": "17 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "EU households could face record gas bills in 2027 even as wholesale prices ease",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/16/eu-households-could-face-record-gas-bills-in-2027-even-as-wholesale-prices-ease",
+        "t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
         "n": 4,
-        "term": "Gas"
+        "term": "Tech"
       },
       "quiet": {
         "t": "Airport privatization closer to reality after Ottawa tables new oversight measures",
         "src": "CBC Business",
         "u": "https://www.cbc.ca/news/politics/airport-privatization-oversight-measures-9.7463854?cmp=rss"
       },
-      "why": "Gas is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Gas story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Tech is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Tech story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
