@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-17T03:20:04.018Z",
+  "updated": "2026-12-17T03:47:36.422Z",
   "week": "17 December 2026",
   "picks": [
     {
@@ -24,7 +24,7 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+        "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
         "n": 4,
