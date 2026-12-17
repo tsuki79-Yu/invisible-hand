@@ -2,24 +2,24 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-17T07:02:59.104Z",
+  "updated": "2026-12-17T09:54:22.221Z",
   "week": "17 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+        "t": "Interest rate vote on knife-edge ahead of decision",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
         "n": 5,
-        "term": "Tech"
+        "term": "Interest"
       },
       "quiet": {
         "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Tech is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Tech story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Interest is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Interest story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
