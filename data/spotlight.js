@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-18T12:58:03.127Z",
+  "updated": "2026-12-18T15:43:52.453Z",
   "week": "18 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "New climate fund approves first tranche of $84m for five countries",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+        "t": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
       },
-      "why": "Bank is all over the news today (8 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Bank story (8 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Bank is all over the news today (8 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Bank story (8 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Trade"
       },
       "quiet": {
-        "t": "How does parental leave affect consumption habits?",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
+        "t": "New climate fund approves first tranche of $84m for five countries",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
       },
-      "why": "Trade is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Trade story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Trade is all over the news today (6 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Trade story (6 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
