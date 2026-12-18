@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-18T09:52:45.106Z",
+  "updated": "2026-12-18T12:58:03.127Z",
   "week": "18 December 2026",
   "picks": [
     {
@@ -31,9 +31,9 @@ window.IH_SPOTLIGHT = {
         "term": "Trade"
       },
       "quiet": {
-        "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+        "t": "How does parental leave affect consumption habits?",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
       },
       "why": "Trade is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
       "whyGz": "Everyone's on the Trade story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Energy"
       },
       "quiet": {
-        "t": "Uzbekistan approves $500 savings deposits for vulnerable children, accessible at age 18",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/17/uzbekistan-approves-500-savings-deposits-for-vulnerable-children-accessible-at-age-18-65317"
+        "t": "Tajikistan Car Imports Face New Age Restrictions",
+        "src": "Times of Central Asia",
+        "u": "https://timesca.com/tajikistan-car-imports-age-limit-recycling-fees/"
       },
-      "why": "In Uzbekistan and Central Asia, Energy is the story most outlets are running (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Energy. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "In Uzbekistan and Central Asia, Energy is the story most outlets are running (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Energy. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     }
   ]
 };
