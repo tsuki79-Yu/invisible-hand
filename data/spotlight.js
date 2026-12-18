@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-17T21:45:24.567Z",
-  "week": "17 December 2026",
+  "updated": "2026-12-18T01:01:42.534Z",
+  "week": "18 December 2026",
   "picks": [
     {
       "loud": {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "t": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
         "n": 6,
-        "term": "Trade"
+        "term": "Inflation"
       },
       "quiet": {
         "t": "My £83 a year pension forecast was a shock - it's never too late to start saving",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Trade is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Trade story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Inflation is all over the news today (6 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Inflation story (6 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
