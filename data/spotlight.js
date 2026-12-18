@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-18T18:53:21.553Z",
+  "updated": "2026-12-18T21:42:19.612Z",
   "week": "18 December 2026",
   "picks": [
     {
@@ -44,7 +44,7 @@ window.IH_SPOTLIGHT = {
         "t": "Uzbekistan proposes G20 countries peaceful nuclear energy partnership in Central Asia",
         "src": "Gazeta.uz",
         "u": "https://www.gazeta.uz/en/2026/12/16/partnership/",
-        "n": 6,
+        "n": 5,
         "term": "Energy"
       },
       "quiet": {
@@ -52,7 +52,7 @@ window.IH_SPOTLIGHT = {
         "src": "Times of Central Asia",
         "u": "https://timesca.com/tajikistan-car-imports-age-limit-recycling-fees/"
       },
-      "why": "In Uzbekistan and Central Asia, Energy is the story most outlets are running (6 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "why": "In Uzbekistan and Central Asia, Energy is the story most outlets are running (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
       "whyGz": "Back home, everyone's covering Energy. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     }
