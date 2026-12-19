@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-19T18:45:59.772Z",
+  "updated": "2026-12-19T21:38:25.527Z",
   "week": "19 December 2026",
   "picks": [
     {
@@ -14,30 +14,30 @@ window.IH_SPOTLIGHT = {
         "term": "Interest"
       },
       "quiet": {
-        "t": "How does parental leave affect consumption habits?",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
+        "t": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
       },
-      "why": "Interest is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Interest story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
-      "topic": "personal"
+      "why": "Interest is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Interest story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
-        "t": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+        "t": "Israel imposes sweeping movement restrictions across West Bank",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
         "n": 3,
         "term": "Bank"
       },
       "quiet": {
-        "t": "Bolivian teachers clash with police at rally against education reforms",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss"
+        "t": "France passes 2027 budget after no-confidence motions fail",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected"
       },
-      "why": "Bank is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Bank story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
-      "topic": "growth"
+      "why": "Bank is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Bank story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     },
     {
       "loud": {
