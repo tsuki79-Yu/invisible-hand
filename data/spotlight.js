@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-18T21:42:19.612Z",
-  "week": "18 December 2026",
+  "updated": "2026-12-19T01:00:34.957Z",
+  "week": "19 December 2026",
   "picks": [
     {
       "loud": {
@@ -27,7 +27,7 @@ window.IH_SPOTLIGHT = {
         "t": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "n": 6,
+        "n": 5,
         "term": "Trade"
       },
       "quiet": {
@@ -35,8 +35,8 @@ window.IH_SPOTLIGHT = {
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
       },
-      "why": "Trade is all over the news today (6 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Trade story (6 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Trade is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Trade story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
