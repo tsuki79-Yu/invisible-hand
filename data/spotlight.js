@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-19T21:38:25.527Z",
-  "week": "19 December 2026",
+  "updated": "2026-12-20T00:59:39.986Z",
+  "week": "20 December 2026",
   "picks": [
     {
       "loud": {
@@ -14,9 +14,9 @@ window.IH_SPOTLIGHT = {
         "term": "Interest"
       },
       "quiet": {
-        "t": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates"
+        "t": "Buy now, pay later loans being used more and more for groceries",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
       },
       "why": "Interest is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
       "whyGz": "Everyone's on the Interest story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
@@ -31,9 +31,9 @@ window.IH_SPOTLIGHT = {
         "term": "Bank"
       },
       "quiet": {
-        "t": "France passes 2027 budget after no-confidence motions fail",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected"
+        "t": "How does parental leave affect consumption habits?",
+        "src": "NPR Economy",
+        "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
       },
       "why": "Bank is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
       "whyGz": "Everyone's on the Bank story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
