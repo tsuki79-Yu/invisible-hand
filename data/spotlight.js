@@ -2,41 +2,24 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-20T06:56:51.756Z",
+  "updated": "2026-12-20T15:13:50.192Z",
   "week": "20 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Huge demand for Grand Theft Auto VI drives up shop sales",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+        "t": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
         "n": 3,
-        "term": "Sales"
+        "term": "Trade"
       },
       "quiet": {
-        "t": "Buy now, pay later loans being used more and more for groceries",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries"
+        "t": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules"
       },
-      "why": "Sales is all over the news today (3 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Sales story (3 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
-    },
-    {
-      "loud": {
-        "t": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Interest"
-      },
-      "quiet": {
-        "t": "How does parental leave affect consumption habits?",
-        "src": "NPR Economy",
-        "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits"
-      },
-      "why": "Interest is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Interest story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Trade is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Trade story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
