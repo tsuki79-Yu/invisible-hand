@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-20T00:59:39.986Z",
+  "updated": "2026-12-20T03:15:20.258Z",
   "week": "20 December 2026",
   "picks": [
     {
