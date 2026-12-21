@@ -2,59 +2,59 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-21T10:26:48.540Z",
+  "updated": "2026-12-21T21:01:47.286Z",
   "week": "21 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "Markets shrug off US export control legislation on chip sales to China – business live",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-        "n": 3,
-        "term": "Export"
+        "t": "China vows measures against US laws to restrict AI chip exports",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Chip"
       },
       "quiet": {
         "t": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
         "src": "The Guardian",
         "u": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules"
       },
-      "why": "Export is all over the news today (3 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Export story (3 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Chip is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Chip story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
       "loud": {
-        "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "t": "US Farm Bill lets American producers use Italian DOP names as generic brands",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands",
         "n": 3,
-        "term": "Christmas"
+        "term": "Bill"
       },
       "quiet": {
-        "t": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272"
+        "t": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
       },
-      "why": "Christmas is all over the news today (3 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Christmas story (3 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Bill is all over the news today (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Bill story (3 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
-        "t": "Tashkent and Tehran seek to simplify cargo transit and expand trade links",
+        "t": "Andijan officials accused of diverting nearly 100 tonnes of subsidized gas",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/21/tashkent-and-tehran-seek-to-simplify-cargo-transit-and-expand-trade-links-65789",
+        "u": "https://kun.uz/en/news/2026/12/21/andijan-officials-accused-of-diverting-nearly-100-tonnes-of-subsidized-gas-65775",
         "n": 3,
-        "term": "Trade"
+        "term": "Gas"
       },
       "quiet": {
-        "t": "Another step toward a common labor market for Turkic states",
+        "t": "ICT services exports to the United States increase 36-fold in five years",
         "src": "UzA",
-        "u": "https://uza.uz/en/posts/another-step-toward-a-common-labor-market-for-turkic-states_961782"
+        "u": "https://uza.uz/en/posts/ict-services-exports-to-the-united-states-increase-36-fold-in-five-years_962094"
       },
-      "why": "In Uzbekistan and Central Asia, Trade is the story most outlets are running (3 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Back home, everyone's covering Trade. Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "In Uzbekistan and Central Asia, Gas is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Gas. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     }
   ]
 };
