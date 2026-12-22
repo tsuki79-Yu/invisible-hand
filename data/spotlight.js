@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-22T09:31:52.797Z",
+  "updated": "2026-12-22T10:04:46.738Z",
   "week": "22 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bill"
       },
       "quiet": {
-        "t": "Cost of living is the top challenge in Europe: Who worries most?",
+        "t": "Commerzbank CEO to step down amid takeover by UniCredit",
         "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/22/cost-of-living-is-the-top-challenge-in-europe-who-worries-most"
+        "u": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"
       },
-      "why": "Bill is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Bill story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
+      "why": "Bill is all over the news today (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Bill story (5 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Chip"
       },
       "quiet": {
-        "t": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-        "src": "France 24 Business",
-        "u": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
+        "t": "Cost of living is the top challenge in Europe: Who worries most?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/22/cost-of-living-is-the-top-challenge-in-europe-who-worries-most"
       },
-      "why": "Chip is all over the news today (4 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Chip story (4 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Chip is all over the news today (4 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Chip story (4 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
