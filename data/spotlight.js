@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-22T02:40:20.437Z",
+  "updated": "2026-12-22T09:31:52.797Z",
   "week": "22 December 2026",
   "picks": [
     {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bill"
       },
       "quiet": {
-        "t": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+        "t": "Cost of living is the top challenge in Europe: Who worries most?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/22/cost-of-living-is-the-top-challenge-in-europe-who-worries-most"
       },
-      "why": "Bill is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Bill story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Bill is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Bill story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Andijan officials accused of diverting nearly 100 tonnes of subsidized gas",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/21/andijan-officials-accused-of-diverting-nearly-100-tonnes-of-subsidized-gas-65775",
+        "t": "State to provide Uzbekneftegaz with interest-free loan of $30 million",
+        "src": "Gazeta.uz",
+        "u": "https://www.gazeta.uz/en/2026/12/22/budgetary-loan/",
         "n": 3,
-        "term": "Gas"
+        "term": "Free"
       },
       "quiet": {
-        "t": "ICT services exports to the United States increase 36-fold in five years",
-        "src": "UzA",
-        "u": "https://uza.uz/en/posts/ict-services-exports-to-the-united-states-increase-36-fold-in-five-years_962094"
+        "t": "Uzbekistan weighs saving gold export gains instead of spending them immediately",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/21/uzbekistan-weighs-saving-gold-export-gains-instead-of-spending-them-immediately-65817"
       },
-      "why": "In Uzbekistan and Central Asia, Gas is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Gas. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "In Uzbekistan and Central Asia, Free is the story most outlets are running (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Free. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     }
   ]
