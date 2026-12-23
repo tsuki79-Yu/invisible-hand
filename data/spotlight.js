@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-22T19:15:36.737Z",
-  "week": "22 December 2026",
+  "updated": "2026-12-23T01:20:26.182Z",
+  "week": "23 December 2026",
   "picks": [
     {
       "loud": {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Bill"
       },
       "quiet": {
-        "t": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
+        "t": "Why TV prices are beating inflation",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Bill is all over the news today (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Bill story (5 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "Bill is all over the news today (5 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Bill story (5 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "topic": "inflation"
     },
     {
       "loud": {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Senate approves tax breaks for tourism, hotels and other businesses in Uzbekistan",
+        "t": "Number of Uzbek labor migrants in Russia drops by 31% to 715,000",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/22/senate-approves-tax-breaks-for-tourism-hotels-and-other-businesses-in-uzbekistan-66003",
+        "u": "https://kun.uz/en/news/2026/12/22/number-of-uzbek-labor-migrants-in-russia-drops-by-31-to-715000-65930",
         "n": 4,
-        "term": "Tourism"
+        "term": "Russia"
       },
       "quiet": {
         "t": "South Korea Funds Research on Cleaner Heating and Carbon Credits in Uzbekistan",
         "src": "Times of Central Asia",
         "u": "https://timesca.com/south-korea-uzbekistan-energy-investments-carbon-credits/"
       },
-      "why": "In Uzbekistan and Central Asia, Tourism is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Tourism. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "why": "In Uzbekistan and Central Asia, Russia is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Russia. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     }
   ]
