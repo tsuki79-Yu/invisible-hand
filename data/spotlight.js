@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-23T09:04:51.025Z",
+  "updated": "2026-12-23T09:53:28.214Z",
   "week": "23 December 2026",
   "picks": [
     {
@@ -27,7 +27,7 @@ window.IH_SPOTLIGHT = {
         "t": "US passes bill to ban prediction market bets on death and war",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-        "n": 5,
+        "n": 4,
         "term": "Bill"
       },
       "quiet": {
@@ -35,8 +35,8 @@ window.IH_SPOTLIGHT = {
         "src": "The Guardian",
         "u": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
       },
-      "why": "Bill is all over the news today (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Bill story (5 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "Bill is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Bill story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     },
     {
