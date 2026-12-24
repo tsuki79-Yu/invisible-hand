@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-24T10:13:30.427Z",
+  "updated": "2026-12-24T18:42:11.038Z",
   "week": "24 December 2026",
   "picks": [
     {
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan expects 3.8-fold increase in electricity demand by 2050",
+        "t": "Working pensioners may face new conditions for income tax exemptions",
         "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/24/uzbekistan-expects-38-fold-increase-in-electricity-demand-by-2050-66269"
+        "u": "https://kun.uz/en/news/2026/12/24/working-pensioners-may-face-new-conditions-for-income-tax-exemptions-66330"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Pensions, savings, debt: not trending, but this is your actual future.",
+      "topic": "personal"
     }
   ]
 };
