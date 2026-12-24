@@ -2,25 +2,25 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-24T01:24:43.986Z",
+  "updated": "2026-12-24T09:19:54.532Z",
   "week": "24 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "US-China trade truce extended by six months",
+        "t": "US and China agree to extend trade truce by six months",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
         "n": 5,
         "term": "China"
       },
       "quiet": {
-        "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss"
+        "t": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn"
       },
-      "why": "China is all over the news today (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the China story (5 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "China is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the China story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Inflation"
       },
       "quiet": {
-        "t": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism"
+        "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss"
       },
-      "why": "Inflation is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "Inflation is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Inflation story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
     },
     {
       "loud": {
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "South Korea Funds Research on Cleaner Heating and Carbon Credits in Uzbekistan",
-        "src": "Times of Central Asia",
-        "u": "https://timesca.com/south-korea-uzbekistan-energy-investments-carbon-credits/"
+        "t": "Uzbekistan expects 3.8-fold increase in electricity demand by 2050",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/24/uzbekistan-expects-38-fold-increase-in-electricity-demand-by-2050-66269"
       },
-      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Back home, everyone's covering Uzbekistans. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     }
   ]
 };
