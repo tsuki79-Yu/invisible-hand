@@ -2,42 +2,42 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-23T18:57:58.475Z",
-  "week": "23 December 2026",
+  "updated": "2026-12-24T01:24:43.986Z",
+  "week": "24 December 2026",
   "picks": [
     {
       "loud": {
-        "t": "China and EU criticise US move to restrict AI chip exports",
+        "t": "US-China trade truce extended by six months",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
+        "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "n": 5,
         "term": "China"
-      },
-      "quiet": {
-        "t": "Japan’s megabanks are betting billions on India’s credit boom",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
-      },
-      "why": "China is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the China story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
-    },
-    {
-      "loud": {
-        "t": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Tax"
       },
       "quiet": {
         "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss"
       },
-      "why": "Tax is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Tax story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "China is all over the news today (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the China story (5 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
+    },
+    {
+      "loud": {
+        "t": "Why TV prices are beating inflation",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Inflation"
+      },
+      "quiet": {
+        "t": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism"
+      },
+      "why": "Inflation is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the Inflation story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "topic": "gdp"
     },
     {
       "loud": {
