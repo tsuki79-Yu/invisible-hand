@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-25T01:17:14.915Z",
+  "updated": "2026-12-25T09:29:21.393Z",
   "week": "25 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "t": "Christmas food prices: What costs more in Europe and what's cheaper?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/25/christmas-food-prices-what-costs-more-in-europe-and-whats-cheaper",
         "n": 3,
-        "term": "Court"
+        "term": "Christmas"
       },
       "quiet": {
         "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
       },
-      "why": "Court is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Court story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "Christmas is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Christmas story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     },
     {
