@@ -2,15 +2,15 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-24T18:42:11.038Z",
-  "week": "24 December 2026",
+  "updated": "2026-12-25T01:17:14.915Z",
+  "week": "25 December 2026",
   "picks": [
     {
       "loud": {
         "t": "US and China agree to extend trade truce by six months",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "n": 5,
+        "n": 4,
         "term": "China"
       },
       "quiet": {
@@ -18,25 +18,25 @@ window.IH_SPOTLIGHT = {
         "src": "The Guardian",
         "u": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn"
       },
-      "why": "China is all over the news today (5 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the China story (5 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "why": "China is all over the news today (4 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Everyone's on the China story (4 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
       "topic": "gdp"
     },
     {
       "loud": {
-        "t": "Why TV prices are beating inflation",
+        "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Inflation"
+        "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "n": 3,
+        "term": "Court"
       },
       "quiet": {
-        "t": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+        "t": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
         "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss"
+        "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
       },
-      "why": "Inflation is all over the news today (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Everyone's on the Inflation story (4 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "Court is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Court story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     },
     {
