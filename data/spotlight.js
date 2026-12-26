@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-25T18:41:09.536Z",
-  "week": "25 December 2026",
+  "updated": "2026-12-26T01:07:34.245Z",
+  "week": "26 December 2026",
   "picks": [
     {
       "loud": {
@@ -24,9 +24,9 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "US and China agree to extend trade truce by six months",
+        "t": "China warns of global economic chaos over US chip law",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
         "n": 3,
         "term": "China"
       },
