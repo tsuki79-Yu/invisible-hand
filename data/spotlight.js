@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-27T05:37:19.614Z",
+  "updated": "2026-12-27T09:25:25.437Z",
   "week": "27 December 2026",
   "picks": [
     {
@@ -41,19 +41,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Uzbekistan plans to attract up to 15 million foreign tourists in 2027",
+        "t": "Uzbekistan to establish Development Bank and National Investment Corporation",
         "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/27/tourism/",
+        "u": "https://www.gazeta.uz/en/2026/12/27/bank-corporation/",
         "n": 4,
-        "term": "Foreign"
+        "term": "Investment"
       },
       "quiet": {
         "t": "Kyrgyzstan prepares to ratify cross-border pension agreement with Uzbekistan",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/25/kyrgyzstan-prepares-to-ratify-cross-border-pension-agreement-with-uzbekistan-66538"
       },
-      "why": "In Uzbekistan and Central Asia, Foreign is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Back home, everyone's covering Foreign. Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Back home, everyone's covering Investment. Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     }
   ]
