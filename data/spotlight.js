@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-27T13:06:26.191Z",
+  "updated": "2026-12-27T19:42:19.519Z",
   "week": "27 December 2026",
   "picks": [
     {
@@ -10,33 +10,16 @@ window.IH_SPOTLIGHT = {
         "t": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-        "n": 4,
+        "n": 3,
         "term": "Christmas"
       },
       "quiet": {
-        "t": "Electrolux says 18,000 customers' credit card details may be stolen",
-        "src": "ABC News Business",
-        "u": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+        "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years"
       },
-      "why": "Christmas is all over the news today (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Christmas story (4 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
-    },
-    {
-      "loud": {
-        "t": "China warns of global economic chaos over US chip law",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "China"
-      },
-      "quiet": {
-        "t": "War and inflation define uncertain future prospects for Iranians",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
-      },
-      "why": "China is all over the news today (3 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the China story (3 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
+      "why": "Christmas is all over the news today (3 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
+      "whyGz": "Everyone's on the Christmas story (3 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
       "topic": "inflation"
     },
     {
