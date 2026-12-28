@@ -2,58 +2,58 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-28T11:17:52.442Z",
+  "updated": "2026-12-28T22:22:45.207Z",
   "week": "28 December 2026",
   "picks": [
-    {
-      "loud": {
-        "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "n": 3,
-        "term": "Trump"
-      },
-      "quiet": {
-        "t": "Global house prices falling - but Italy bucks EU trend over last 15 years",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years"
-      },
-      "why": "Trump is all over the news today (3 outlets). Inflation decides how far every paycheque stretches and what the central bank does next. It shapes daily life long after the buzz around today's top story fades.",
-      "whyGz": "Everyone's on the Trump story (3 outlets). Inflation = how far your money goes. It hits everyone's wallet, so it matters way longer than today's drama.",
-      "topic": "inflation"
-    },
     {
       "loud": {
         "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "src": "BBC Business",
         "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "n": 3,
+        "n": 4,
         "term": "Singapore"
       },
       "quiet": {
-        "t": "Japan’s megabanks are betting billions on India’s credit boom",
-        "src": "CNBC",
-        "u": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+        "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax"
       },
-      "why": "Singapore is all over the news today (3 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
-      "whyGz": "Everyone's on the Singapore story (3 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
-      "topic": "banking"
+      "why": "Singapore is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Singapore story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
-        "t": "Uzbekistan to establish Development Bank and National Investment Corporation",
-        "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/27/bank-corporation/",
+        "t": "Wall Street slips and dollar rises after US strikes on Cuba",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
         "n": 3,
-        "term": "Investment"
+        "term": "Cuba"
+      },
+      "quiet": {
+        "t": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
+        "src": "CBC Business",
+        "u": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss"
+      },
+      "why": "Cuba is all over the news today (3 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Everyone's on the Cuba story (3 outlets). Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "topic": "trade"
+    },
+    {
+      "loud": {
+        "t": "Uzbekistan plans to attract up to 15 million foreign tourists in 2027",
+        "src": "Gazeta.uz",
+        "u": "https://www.gazeta.uz/en/2026/12/27/tourism/",
+        "n": 3,
+        "term": "Foreign"
       },
       "quiet": {
         "t": "Natural gas flows recorded at two new wells in Bukhara region, with potential output of 450,000 cubic metres per day",
         "src": "Kun.uz",
         "u": "https://kun.uz/en/news/2026/12/28/natural-gas-flows-recorded-at-two-new-wells-in-bukhara-region-with-potential-output-of-450000-cubic-metres-per-day-66797"
       },
-      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (3 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Back home, everyone's covering Investment. Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
+      "why": "In Uzbekistan and Central Asia, Foreign is the story most outlets are running (3 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
+      "whyGz": "Back home, everyone's covering Foreign. Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
       "topic": "gdp"
     }
   ]
