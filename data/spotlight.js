@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-29T09:59:36.885Z",
+  "updated": "2026-12-29T17:12:39.395Z",
   "week": "29 December 2026",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+        "t": "Wall Street slips and dollar rises after US strikes on Cuba",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
         "n": 3,
-        "term": "Workers"
+        "term": "Cuba"
       },
       "quiet": {
         "t": "Portugal fuel prices to rise twice this week, second increase from 2027 carbon tax",
         "src": "Euronews Business",
         "u": "https://www.euronews.com/2026/12/28/portugal-fuel-prices-to-rise-twice-this-week-second-increase-from-2027-carbon-tax"
       },
-      "why": "Workers is all over the news today (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Workers story (3 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "why": "Cuba is all over the news today (3 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Cuba story (3 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
       "topic": "market-failures"
     },
     {
@@ -44,7 +44,7 @@ window.IH_SPOTLIGHT = {
         "t": "Uzbekistan to establish Development Bank and National Investment Corporation",
         "src": "Gazeta.uz",
         "u": "https://www.gazeta.uz/en/2026/12/27/bank-corporation/",
-        "n": 4,
+        "n": 5,
         "term": "Investment"
       },
       "quiet": {
@@ -52,7 +52,7 @@ window.IH_SPOTLIGHT = {
         "src": "Daryo",
         "u": "https://daryo.uz/en/2026/12/29/uzbekistan-to-test-open-banking-system-between-five-banks/"
       },
-      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (5 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
       "whyGz": "Back home, everyone's covering Investment. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
       "topic": "banking"
     }
