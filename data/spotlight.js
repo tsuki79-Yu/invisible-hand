@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-29T06:59:17.523Z",
+  "updated": "2026-12-29T09:59:36.885Z",
   "week": "29 December 2026",
   "picks": [
     {
@@ -48,13 +48,13 @@ window.IH_SPOTLIGHT = {
         "term": "Investment"
       },
       "quiet": {
-        "t": "Fruit and grape exports generate $755 million in 2026",
-        "src": "Kun.uz",
-        "u": "https://kun.uz/en/news/2026/12/29/fruit-and-grape-exports-generate-755-million-in-2026-66936"
+        "t": "Uzbekistan to test Open Banking system between five banks",
+        "src": "Daryo",
+        "u": "https://daryo.uz/en/2026/12/29/uzbekistan-to-test-open-banking-system-between-five-banks/"
       },
-      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Investment. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
-      "topic": "trade"
+      "why": "In Uzbekistan and Central Asia, Investment is the story most outlets are running (4 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Back home, everyone's covering Investment. Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     }
   ]
 };
