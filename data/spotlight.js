@@ -2,9 +2,26 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-31T06:10:25.051Z",
+  "updated": "2026-12-31T09:50:43.832Z",
   "week": "31 December 2026",
   "picks": [
+    {
+      "loud": {
+        "t": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "n": 5,
+        "term": "Oil"
+      },
+      "quiet": {
+        "t": "Hezbollah protesters block roads near Lebanon’s central bank",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+      },
+      "why": "Oil is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
+      "whyGz": "Everyone's on the Oil story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
+      "topic": "central-banks"
+    },
     {
       "loud": {
         "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -14,29 +31,12 @@ window.IH_SPOTLIGHT = {
         "term": "Gucci"
       },
       "quiet": {
-        "t": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
-      },
-      "why": "Gucci is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Gucci story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
-    },
-    {
-      "loud": {
-        "t": "Google says cutting-edge AI code stolen in Christmas hack",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Google"
-      },
-      "quiet": {
         "t": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss"
       },
-      "why": "Google is all over the news today (4 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
-      "whyGz": "Everyone's on the Google story (4 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
+      "why": "Gucci is all over the news today (5 outlets). Pensions, savings and household debt decide people's financial security. They rarely trend, but they matter.",
+      "whyGz": "Everyone's on the Gucci story (5 outlets). Pensions, savings, debt: not trending, but this is your actual future.",
       "topic": "personal"
     },
     {
