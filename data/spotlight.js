@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2027-01-01T10:11:39.911Z",
+  "updated": "2027-01-01T17:20:14.081Z",
   "week": "1 January 2027",
   "picks": [
     {
@@ -24,20 +24,20 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+        "t": "Why has the US banned Chinese cars?",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-        "n": 5,
-        "term": "Gucci"
+        "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "n": 4,
+        "term": "Chinese"
       },
       "quiet": {
-        "t": "Household energy bills forecast to fall in spring - but by just 1%",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+        "t": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss"
       },
-      "why": "Gucci is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Gucci story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Chinese is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Chinese story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
@@ -48,9 +48,9 @@ window.IH_SPOTLIGHT = {
         "term": "Uzbekistans"
       },
       "quiet": {
-        "t": "Uzbekistan to allow imports of right-hand-drive vehicles for driver training",
+        "t": "Uzbekistan extends zero import duties on selected food and consumer goods until 2028",
         "src": "Daryo",
-        "u": "https://daryo.uz/en/2026/12/31/uzbekistan-to-allow-imports-of-right-hand-drive-vehicles-for-driver-training/"
+        "u": "https://daryo.uz/en/2027/01/01/uzbekistan-extends-zero-import-duties-on-selected-food-and-consumer-goods-until-2028/"
       },
       "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
       "whyGz": "Back home, everyone's covering Uzbekistans. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
