@@ -2,25 +2,25 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2026-12-31T21:22:13.893Z",
-  "week": "31 December 2026",
+  "updated": "2027-01-01T06:45:09.342Z",
+  "week": "1 January 2027",
   "picks": [
     {
       "loud": {
-        "t": "Trump signs legislation to ban Chinese cars from US market",
+        "t": "Trump raises US auto tariffs on Canada in trade war escalation",
         "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "u": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "n": 6,
         "term": "Trump"
       },
       "quiet": {
-        "t": "US unemployment claims rise slightly as states recover from system breaches",
-        "src": "Al Jazeera",
-        "u": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss"
+        "t": "Will 2027 be the year that investors move back to bonds?",
+        "src": "Euronews Business",
+        "u": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds"
       },
-      "why": "Trump is all over the news today (6 outlets). Growth and jobs data show whether an economy is actually getting stronger. For most people that matters more than the day's loudest headline.",
-      "whyGz": "Everyone's on the Trump story (6 outlets). Growth + jobs data = is the economy actually ok? That affects way more people than the headline drama.",
-      "topic": "gdp"
+      "why": "Trump is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
+      "whyGz": "Everyone's on the Trump story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
+      "topic": "markets"
     },
     {
       "loud": {
@@ -31,29 +31,29 @@ window.IH_SPOTLIGHT = {
         "term": "Gucci"
       },
       "quiet": {
-        "t": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-        "src": "The Guardian",
-        "u": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
+        "t": "Household energy bills forecast to fall in spring - but by just 1%",
+        "src": "BBC Business",
+        "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
       },
-      "why": "Gucci is all over the news today (5 outlets). Interest rate decisions change the cost of every loan, mortgage and savings account. They move economies slowly, but for years.",
-      "whyGz": "Everyone's on the Gucci story (5 outlets). Rates decide what your loans cost and what your savings earn. Slow burn, huge impact.",
-      "topic": "central-banks"
+      "why": "Gucci is all over the news today (5 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
+      "whyGz": "Everyone's on the Gucci story (5 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
+      "topic": "market-failures"
     },
     {
       "loud": {
-        "t": "Uzbekistan plans attracting more foreign universities to offer world-class education inside country",
-        "src": "Gazeta.uz",
-        "u": "https://www.gazeta.uz/en/2026/12/29/edu/",
-        "n": 5,
-        "term": "Foreign"
+        "t": "Uzbekistan’s gold export revenue falls by 58.7% in January–November",
+        "src": "Kun.uz",
+        "u": "https://kun.uz/en/news/2026/12/30/uzbekistans-gold-export-revenue-falls-by-587-in-january-november-67139",
+        "n": 4,
+        "term": "Uzbekistans"
       },
       "quiet": {
         "t": "Uzbekistan to allow imports of right-hand-drive vehicles for driver training",
         "src": "Daryo",
         "u": "https://daryo.uz/en/2026/12/31/uzbekistan-to-allow-imports-of-right-hand-drive-vehicles-for-driver-training/"
       },
-      "why": "In Uzbekistan and Central Asia, Foreign is the story most outlets are running (5 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
-      "whyGz": "Back home, everyone's covering Foreign. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
+      "why": "In Uzbekistan and Central Asia, Uzbekistans is the story most outlets are running (4 outlets). Trade and currency moves change what imports cost and which industries win or lose, often before anyone notices.",
+      "whyGz": "Back home, everyone's covering Uzbekistans. Trade and currency moves decide what your imported stuff costs. Quiet, but it adds up.",
       "topic": "trade"
     }
   ]
