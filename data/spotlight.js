@@ -2,8 +2,8 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2027-01-01T23:32:23.694Z",
-  "week": "1 January 2027",
+  "updated": "2027-01-02T05:59:54.320Z",
+  "week": "2 January 2027",
   "picks": [
     {
       "loud": {
@@ -14,13 +14,13 @@ window.IH_SPOTLIGHT = {
         "term": "Trump"
       },
       "quiet": {
-        "t": "Will 2027 be the year that investors move back to bonds?",
-        "src": "Euronews Business",
-        "u": "https://www.euronews.com/2027/01/01/will-2027-be-the-year-that-investors-move-back-to-bonds"
+        "t": "Two Palestinian children injured during Israeli settler attack in West Bank",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
       },
-      "why": "Trump is all over the news today (6 outlets). Bond yields set the price of borrowing for governments, firms and households. When they move, everything else follows.",
-      "whyGz": "Everyone's on the Trump story (6 outlets). Bond yields = the price of borrowing for literally everyone. When they move, everything moves.",
-      "topic": "markets"
+      "why": "Trump is all over the news today (6 outlets). Stress in banks and credit spreads quietly to every borrower and business. Financial crises usually start with stories like this one.",
+      "whyGz": "Everyone's on the Trump story (6 outlets). Bank and credit stress spreads to everyone who borrows. Crises usually start with a headline like this.",
+      "topic": "banking"
     },
     {
       "loud": {
@@ -31,13 +31,13 @@ window.IH_SPOTLIGHT = {
         "term": "Chinese"
       },
       "quiet": {
-        "t": "Household energy bills forecast to fall in spring - but by just 1%",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+        "t": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
+        "src": "Al Jazeera",
+        "u": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss"
       },
-      "why": "Chinese is all over the news today (4 outlets). Energy and climate costs often land on people who aren't part of the deal. When prices leave those costs out, problems build up quietly.",
-      "whyGz": "Everyone's on the Chinese story (4 outlets). Energy and climate costs hit people who never agreed to them. That's an externality, and it's a big deal.",
-      "topic": "market-failures"
+      "why": "Chinese is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Chinese story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "topic": "growth"
     },
     {
       "loud": {
