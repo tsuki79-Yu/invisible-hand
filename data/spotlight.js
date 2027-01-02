@@ -2,7 +2,7 @@
    To write the picks by hand, set mode to "editor" and update "updated": the automatic picker then waits 7 days. */
 window.IH_SPOTLIGHT = {
   "mode": "auto",
-  "updated": "2027-01-02T05:59:54.320Z",
+  "updated": "2027-01-02T09:34:52.022Z",
   "week": "2 January 2027",
   "picks": [
     {
@@ -24,19 +24,19 @@ window.IH_SPOTLIGHT = {
     },
     {
       "loud": {
-        "t": "Why has the US banned Chinese cars?",
-        "src": "BBC Business",
-        "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-        "n": 4,
-        "term": "Chinese"
+        "t": "US housing market is in a slump – and next year might not be much better",
+        "src": "The Guardian",
+        "u": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+        "n": 3,
+        "term": "Next"
       },
       "quiet": {
         "t": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
         "src": "Al Jazeera",
         "u": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss"
       },
-      "why": "Chinese is all over the news today (4 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
-      "whyGz": "Everyone's on the Chinese story (4 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
+      "why": "Next is all over the news today (3 outlets). Investment, productivity and reform decide living standards over decades, far longer than any news cycle.",
+      "whyGz": "Everyone's on the Next story (3 outlets). This is the long game: investment and reforms decide how rich a country gets over decades.",
       "topic": "growth"
     },
     {
